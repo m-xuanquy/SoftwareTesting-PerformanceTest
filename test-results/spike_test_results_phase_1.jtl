@@ -1,0 +1,917 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1768143786360,60,Get Login Page,200,OK,Phase 1 - Normal Load 1-1,text,true,,3785,198,2,2,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768143787857,58,Get Login Page,200,OK,Phase 1 - Normal Load 1-2,text,true,,3789,198,3,3,http://localhost:8080/web/index.php/auth/login,58,0,1
+1768143788422,398,Login,200,OK,Phase 1 - Normal Load 1-1,text,true,,7831,736,3,3,http://localhost:8080/web/index.php/dashboard/index,321,0,0
+1768143788422,322,Login-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,809,469,3,3,http://localhost:8080/web/index.php/auth/validate,321,0,0
+1768143788744,76,Login-1,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,267,3,3,http://localhost:8080/web/index.php/dashboard/index,75,0,0
+1768143789358,60,Get Login Page,200,OK,Phase 1 - Normal Load 1-3,text,true,,3764,198,4,4,http://localhost:8080/web/index.php/auth/login,59,0,0
+1768143789916,383,Login,200,OK,Phase 1 - Normal Load 1-2,text,true,,7831,740,4,4,http://localhost:8080/web/index.php/dashboard/index,310,0,1
+1768143789916,310,Login-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,809,473,4,4,http://localhost:8080/web/index.php/auth/validate,310,0,1
+1768143790226,73,Login-1,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,267,4,4,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768143790820,76,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-1,text,true,,6631,261,5,5,http://localhost:8080/web/index.php/recruitment/viewCandidates,76,0,1
+1768143790857,57,Get Login Page,200,OK,Phase 1 - Normal Load 1-4,text,true,,3782,198,5,5,http://localhost:8080/web/index.php/auth/login,57,0,1
+1768143791418,378,Login,200,OK,Phase 1 - Normal Load 1-3,text,true,,7831,715,5,5,http://localhost:8080/web/index.php/dashboard/index,302,0,1
+1768143791418,302,Login-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,809,448,5,5,http://localhost:8080/web/index.php/auth/validate,302,0,1
+1768143791720,76,Login-1,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,267,5,5,http://localhost:8080/web/index.php/dashboard/index,76,0,1
+1768143792300,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-2,text,true,,6631,261,6,6,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,1
+1768143792357,45,Get Login Page,200,OK,Phase 1 - Normal Load 1-5,text,true,,3775,198,6,6,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143792896,71,Add Candidate,200,OK,Phase 1 - Normal Load 1-1,text,true,,333,526,6,6,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,1
+1768143792915,436,Login,200,OK,Phase 1 - Normal Load 1-4,text,true,,7831,733,6,6,http://localhost:8080/web/index.php/dashboard/index,318,0,1
+1768143792915,318,Login-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,809,466,6,6,http://localhost:8080/web/index.php/auth/validate,318,0,1
+1768143793233,118,Login-1,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,267,6,6,http://localhost:8080/web/index.php/dashboard/index,117,0,1
+1768143793797,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-3,text,true,,6631,261,7,7,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,1
+1768143793859,51,Get Login Page,200,OK,Phase 1 - Normal Load 1-6,text,true,,3764,198,7,7,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143794366,72,Add Candidate,200,OK,Phase 1 - Normal Load 1-2,text,true,,341,535,7,7,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,0
+1768143794404,380,Login,200,OK,Phase 1 - Normal Load 1-5,text,true,,7831,726,7,7,http://localhost:8080/web/index.php/dashboard/index,310,0,1
+1768143794404,310,Login-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,809,459,7,7,http://localhost:8080/web/index.php/auth/validate,310,0,1
+1768143794714,70,Login-1,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,267,7,7,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768143794969,120,Get Login Page,200,OK,Phase 1 - Normal Load 1-1,text,true,,7745,495,8,8,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768143794969,52,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,245,8,8,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143795021,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,250,8,8,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143795356,43,Get Login Page,200,OK,Phase 1 - Normal Load 1-7,text,true,,3783,198,8,8,http://localhost:8080/web/index.php/auth/login,43,0,0
+1768143795351,62,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-4,text,true,,6631,261,8,8,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768143795863,74,Add Candidate,200,OK,Phase 1 - Normal Load 1-3,text,true,,343,531,8,8,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,1
+1768143795911,374,Login,200,OK,Phase 1 - Normal Load 1-6,text,true,,7831,715,8,8,http://localhost:8080/web/index.php/dashboard/index,297,0,1
+1768143795911,298,Login-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,809,448,8,8,http://localhost:8080/web/index.php/auth/validate,297,0,1
+1768143796209,76,Login-1,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,267,8,8,http://localhost:8080/web/index.php/dashboard/index,76,0,0
+1768143796439,116,Get Login Page,200,OK,Phase 1 - Normal Load 1-2,text,true,,7745,495,9,9,http://localhost:8080/web/index.php/dashboard/index,56,0,1
+1768143796439,56,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,245,9,9,http://localhost:8080/web/index.php/auth/login,56,0,1
+1768143796495,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,250,9,9,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143796785,64,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-5,text,true,,6631,261,9,9,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,0
+1768143796857,49,Get Login Page,200,OK,Phase 1 - Normal Load 1-8,text,true,,3763,198,9,9,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143797091,150,Login,200,OK,Phase 1 - Normal Load 1-1,text,true,,8443,882,9,9,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143797091,43,Login-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,698,353,9,9,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143797134,46,Login-1,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,262,9,9,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143797180,61,Login-2,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,267,9,9,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143797413,81,Add Candidate,200,OK,Phase 1 - Normal Load 1-4,text,true,,333,527,9,9,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,80,0,1
+1768143797400,381,Login,200,OK,Phase 1 - Normal Load 1-7,text,true,,7831,734,9,9,http://localhost:8080/web/index.php/dashboard/index,312,0,0
+1768143797400,313,Login-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,809,467,9,9,http://localhost:8080/web/index.php/auth/validate,312,0,0
+1768143797713,68,Login-1,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,267,9,9,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143797938,109,Get Login Page,200,OK,Phase 1 - Normal Load 1-3,text,true,,7745,495,10,10,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143797938,51,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,245,10,10,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143797989,58,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,250,10,10,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143798286,104,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-6,text,true,,6631,261,10,10,http://localhost:8080/web/index.php/recruitment/viewCandidates,104,0,0
+1768143798357,82,Get Login Page,200,OK,Phase 1 - Normal Load 1-9,text,true,,3759,198,10,10,http://localhost:8080/web/index.php/auth/login,82,0,1
+1768143798555,163,Login,200,OK,Phase 1 - Normal Load 1-2,text,true,,8443,882,10,10,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143798555,50,Login-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,698,353,10,10,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143798605,48,Login-1,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,262,10,10,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143798653,65,Login-2,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,267,10,10,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768143798850,66,Add Candidate,200,OK,Phase 1 - Normal Load 1-5,text,true,,334,530,10,10,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,65,0,1
+1768143798908,368,Login,200,OK,Phase 1 - Normal Load 1-8,text,true,,7831,714,10,10,http://localhost:8080/web/index.php/dashboard/index,296,0,1
+1768143798908,296,Login-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,809,447,10,10,http://localhost:8080/web/index.php/auth/validate,296,0,1
+1768143799204,72,Login-1,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,267,10,10,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768143799241,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-1,text,true,,6631,261,10,10,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,1
+1768143799495,116,Get Login Page,200,OK,Phase 1 - Normal Load 1-4,text,true,,7745,495,11,11,http://localhost:8080/web/index.php/dashboard/index,53,0,0
+1768143799495,53,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,245,11,11,http://localhost:8080/web/index.php/auth/login,53,0,0
+1768143799549,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,250,11,11,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143799782,66,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-7,text,true,,6631,261,11,11,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,0
+1768143799857,46,Get Login Page,200,OK,Phase 1 - Normal Load 1-10,text,true,,3786,198,11,11,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143800048,167,Login,200,OK,Phase 1 - Normal Load 1-3,text,true,,8443,882,11,11,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143800048,48,Login-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,698,353,11,11,http://localhost:8080/web/index.php/auth/validate,48,0,1
+1768143800096,48,Login-1,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,262,11,11,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143800144,71,Login-2,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,267,11,11,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143800390,73,Add Candidate,200,OK,Phase 1 - Normal Load 1-6,text,true,,339,537,11,11,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,1
+1768143800720,66,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-2,text,true,,6631,261,11,11,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,0
+1768143800440,373,Login,200,OK,Phase 1 - Normal Load 1-9,text,true,,7831,710,11,11,http://localhost:8080/web/index.php/dashboard/index,300,0,0
+1768143800440,300,Login-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,809,443,11,11,http://localhost:8080/web/index.php/auth/validate,300,0,0
+1768143800740,73,Login-1,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,267,11,11,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768143800917,109,Get Login Page,200,OK,Phase 1 - Normal Load 1-5,text,true,,7745,495,12,12,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143800917,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,245,12,12,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143800965,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,250,12,12,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143801277,84,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-8,text,true,,6631,261,12,12,http://localhost:8080/web/index.php/recruitment/viewCandidates,83,0,1
+1768143801310,77,Add Candidate,200,OK,Phase 1 - Normal Load 1-1,text,true,,342,537,12,12,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,77,0,1
+1768143801358,51,Get Login Page,200,OK,Phase 1 - Normal Load 1-11,text,true,,3789,198,12,12,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143801612,159,Login,200,OK,Phase 1 - Normal Load 1-4,text,true,,8443,882,12,12,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143801612,44,Login-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,698,353,12,12,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143801656,53,Login-1,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,262,12,12,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768143801709,62,Login-2,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,267,12,12,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143801849,66,Add Candidate,200,OK,Phase 1 - Normal Load 1-7,text,true,,346,539,12,12,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,65,0,1
+1768143801903,370,Login,200,OK,Phase 1 - Normal Load 1-10,text,true,,7831,737,12,12,http://localhost:8080/web/index.php/dashboard/index,300,0,1
+1768143801903,301,Login-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,809,470,12,12,http://localhost:8080/web/index.php/auth/validate,300,0,1
+1768143802204,69,Login-1,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,267,12,12,http://localhost:8080/web/index.php/dashboard/index,69,0,0
+1768143802217,58,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-3,text,true,,6631,261,12,12,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,0
+1768143802465,122,Get Login Page,200,OK,Phase 1 - Normal Load 1-6,text,true,,7745,495,13,13,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143802465,55,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,245,13,13,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768143802520,67,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,250,13,13,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143802787,67,Add Candidate,200,OK,Phase 1 - Normal Load 1-2,text,true,,345,536,13,13,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,0
+1768143802813,62,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-9,text,true,,6631,261,13,13,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768143802857,47,Get Login Page,200,OK,Phase 1 - Normal Load 1-12,text,true,,3774,198,13,13,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143803027,168,Login,200,OK,Phase 1 - Normal Load 1-5,text,true,,8443,882,13,13,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143803027,46,Login-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,698,353,13,13,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768143803073,51,Login-1,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,262,13,13,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143803124,71,Login-2,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,267,13,13,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143803361,85,Add Candidate,200,OK,Phase 1 - Normal Load 1-8,text,true,,342,536,13,13,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,84,0,0
+1768143803388,148,Get Login Page,200,OK,Phase 1 - Normal Load 1-1,text,true,,7745,495,13,13,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768143803388,74,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,245,13,13,http://localhost:8080/web/index.php/auth/login,74,0,1
+1768143803462,74,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,250,13,13,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768143803409,401,Login,200,OK,Phase 1 - Normal Load 1-11,text,true,,7831,740,13,13,http://localhost:8080/web/index.php/dashboard/index,321,0,1
+1768143803409,322,Login-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,809,473,13,13,http://localhost:8080/web/index.php/auth/validate,321,0,1
+1768143803731,79,Login-1,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,267,13,13,http://localhost:8080/web/index.php/dashboard/index,78,0,1
+1768143803772,70,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-4,text,true,,6631,261,13,13,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,0
+1768143803916,111,Get Login Page,200,OK,Phase 1 - Normal Load 1-7,text,true,,7745,495,14,14,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143803916,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,245,14,14,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143803964,63,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,250,14,14,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143804275,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-10,text,true,,6631,261,14,14,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,1
+1768143804276,72,Add Candidate,200,OK,Phase 1 - Normal Load 1-3,text,true,,340,534,14,14,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,0
+1768143804359,47,Get Login Page,200,OK,Phase 1 - Normal Load 1-13,text,true,,3773,198,14,14,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143804588,166,Login,200,OK,Phase 1 - Normal Load 1-6,text,true,,8443,882,14,14,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143804588,45,Login-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,698,353,14,14,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143804633,55,Login-1,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,262,14,14,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768143804689,65,Login-2,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,267,14,14,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768143804876,75,Add Candidate,200,OK,Phase 1 - Normal Load 1-9,text,true,,336,529,14,14,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,75,0,0
+1768143804855,140,Get Login Page,200,OK,Phase 1 - Normal Load 1-2,text,true,,7745,495,14,14,http://localhost:8080/web/index.php/dashboard/index,56,0,1
+1768143804855,57,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,245,14,14,http://localhost:8080/web/index.php/auth/login,56,0,1
+1768143804912,83,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,250,14,14,http://localhost:8080/web/index.php/dashboard/index,82,0,0
+1768143805196,71,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-5,text,true,,6631,261,14,14,http://localhost:8080/web/index.php/recruitment/viewCandidates,71,0,1
+1768143804905,402,Login,200,OK,Phase 1 - Normal Load 1-12,text,true,,7831,725,14,14,http://localhost:8080/web/index.php/dashboard/index,330,0,1
+1768143804905,331,Login-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,809,458,14,14,http://localhost:8080/web/index.php/auth/validate,330,0,1
+1768143805236,71,Login-1,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,267,14,14,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768143805446,108,Get Login Page,200,OK,Phase 1 - Normal Load 1-8,text,true,,7745,495,15,15,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143805446,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,245,15,15,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143805495,59,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,250,15,15,http://localhost:8080/web/index.php/dashboard/index,58,0,0
+1768143805537,163,Login,200,OK,Phase 1 - Normal Load 1-1,text,true,,8443,882,15,15,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768143805537,42,Login-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,698,353,15,15,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768143805579,45,Login-1,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,262,15,15,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143805624,76,Login-2,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,267,15,15,http://localhost:8080/web/index.php/dashboard/index,76,0,0
+1768143805810,63,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-11,text,true,,6631,261,15,15,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768143805859,50,Get Login Page,200,OK,Phase 1 - Normal Load 1-14,text,true,,3775,198,15,15,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768143805842,77,Add Candidate,200,OK,Phase 1 - Normal Load 1-4,text,true,,343,534,15,15,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,1
+1768143806028,153,Login,200,OK,Phase 1 - Normal Load 1-7,text,true,,8443,882,15,15,http://localhost:8080/web/index.php/dashboard/index,40,0,0
+1768143806028,41,Login-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,698,353,15,15,http://localhost:8080/web/index.php/auth/validate,40,0,0
+1768143806069,48,Login-1,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,262,15,15,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143806117,64,Login-2,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,267,15,15,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768143806340,68,Add Candidate,200,OK,Phase 1 - Normal Load 1-10,text,true,,340,530,15,15,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,0
+1768143806349,111,Get Login Page,200,OK,Phase 1 - Normal Load 1-3,text,true,,7745,495,15,15,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143806349,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,245,15,15,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143806398,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,250,15,15,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143806407,375,Login,200,OK,Phase 1 - Normal Load 1-13,text,true,,7831,724,15,15,http://localhost:8080/web/index.php/dashboard/index,298,0,0
+1768143806407,298,Login-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,809,457,15,15,http://localhost:8080/web/index.php/auth/validate,298,0,0
+1768143806706,76,Login-1,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,267,15,15,http://localhost:8080/web/index.php/dashboard/index,76,0,0
+1768143806754,67,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-6,text,true,,6631,261,15,15,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143806952,133,Get Login Page,200,OK,Phase 1 - Normal Load 1-9,text,true,,7745,495,16,16,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768143806952,56,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,245,16,16,http://localhost:8080/web/index.php/auth/login,56,0,0
+1768143807008,77,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,250,16,16,http://localhost:8080/web/index.php/dashboard/index,76,0,1
+1768143806996,176,Login,200,OK,Phase 1 - Normal Load 1-2,text,true,,8443,882,16,16,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143806996,60,Login-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,698,353,16,16,http://localhost:8080/web/index.php/auth/validate,59,0,1
+1768143807056,53,Login-1,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,262,16,16,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768143807109,63,Login-2,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,267,16,16,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143807267,84,Add Candidate,200,OK,Phase 1 - Normal Load 1-5,text,true,,337,530,16,16,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,84,0,1
+1768143807308,74,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-12,text,true,,6631,261,16,16,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,0
+1768143807357,49,Get Login Page,200,OK,Phase 1 - Normal Load 1-15,text,true,,3761,198,16,16,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143807555,161,Login,200,OK,Phase 1 - Normal Load 1-8,text,true,,8443,882,16,16,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143807555,43,Login-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,698,353,16,16,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143807598,45,Login-1,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,262,16,16,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143807643,73,Login-2,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,267,16,16,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768143807701,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-1,text,true,,6631,261,16,16,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,0
+1768143807874,69,Add Candidate,200,OK,Phase 1 - Normal Load 1-11,text,true,,339,533,16,16,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,69,0,1
+1768143807920,123,Get Login Page,200,OK,Phase 1 - Normal Load 1-4,text,true,,7745,495,16,16,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143807920,59,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,245,16,16,http://localhost:8080/web/index.php/auth/login,59,0,1
+1768143807979,64,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,250,16,16,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143808182,70,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-7,text,true,,6631,261,16,16,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,0
+1768143807910,394,Login,200,OK,Phase 1 - Normal Load 1-14,text,true,,7831,726,16,16,http://localhost:8080/web/index.php/dashboard/index,327,0,1
+1768143807910,327,Login-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,809,459,16,16,http://localhost:8080/web/index.php/auth/validate,327,0,1
+1768143808237,67,Login-1,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,267,16,16,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143808409,121,Get Login Page,200,OK,Phase 1 - Normal Load 1-10,text,true,,7745,495,17,17,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768143808409,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,245,17,17,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768143808458,72,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,250,17,17,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768143808461,161,Login,200,OK,Phase 1 - Normal Load 1-3,text,true,,8443,882,17,17,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768143808461,49,Login-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,698,353,17,17,http://localhost:8080/web/index.php/auth/validate,49,0,0
+1768143808510,52,Login-1,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,262,17,17,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143808562,60,Login-2,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,267,17,17,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143808784,74,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-13,text,true,,6631,261,17,17,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768143808821,78,Add Candidate,200,OK,Phase 1 - Normal Load 1-6,text,true,,339,530,17,17,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,77,0,1
+1768143808857,49,Get Login Page,200,OK,Phase 1 - Normal Load 1-16,text,true,,3786,198,17,17,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143809174,72,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-2,text,true,,6631,261,17,17,http://localhost:8080/web/index.php/recruitment/viewCandidates,71,0,1
+1768143809087,166,Login,200,OK,Phase 1 - Normal Load 1-9,text,true,,8443,882,17,17,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143809087,49,Login-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,698,353,17,17,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143809136,57,Login-1,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,262,17,17,http://localhost:8080/web/index.php/auth/login,57,0,1
+1768143809193,60,Login-2,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,267,17,17,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143809382,84,Add Candidate,200,OK,Phase 1 - Normal Load 1-12,text,true,,335,530,17,17,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,84,0,0
+1768143809352,123,Get Login Page,200,OK,Phase 1 - Normal Load 1-5,text,true,,7745,495,17,17,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768143809352,51,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,245,17,17,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143809403,72,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,250,17,17,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768143809717,58,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-8,text,true,,6631,261,17,17,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,1
+1768143809407,380,Login,200,OK,Phase 1 - Normal Load 1-15,text,true,,7831,712,17,17,http://localhost:8080/web/index.php/dashboard/index,305,0,0
+1768143809407,305,Login-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,809,445,17,17,http://localhost:8080/web/index.php/auth/validate,305,0,0
+1768143809712,75,Login-1,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,267,17,17,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768143809767,64,Add Candidate,200,OK,Phase 1 - Normal Load 1-1,text,true,,339,534,17,17,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,63,0,0
+1768143809945,115,Get Login Page,200,OK,Phase 1 - Normal Load 1-11,text,true,,7745,495,18,18,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143809945,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,245,18,18,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143809993,67,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,250,18,18,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143810043,156,Login,200,OK,Phase 1 - Normal Load 1-4,text,true,,8443,882,18,18,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143810043,49,Login-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,698,353,18,18,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143810092,46,Login-1,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,262,18,18,http://localhost:8080/web/index.php/auth/login,46,0,0
+1768143810138,61,Login-2,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,267,18,18,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143810252,74,Add Candidate,200,OK,Phase 1 - Normal Load 1-7,text,true,,333,525,18,18,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,73,0,1
+1768143810305,74,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-14,text,true,,6631,261,18,18,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768143810356,51,Get Login Page,200,OK,Phase 1 - Normal Load 1-17,text,true,,3777,198,18,18,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143810624,64,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-3,text,true,,6631,261,18,18,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,0
+1768143810531,157,Login,200,OK,Phase 1 - Normal Load 1-10,text,true,,8443,882,18,18,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768143810531,46,Login-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,698,353,18,18,http://localhost:8080/web/index.php/auth/validate,46,0,1
+1768143810577,48,Login-1,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,262,18,18,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143810625,63,Login-2,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,267,18,18,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143810858,66,Add Candidate,200,OK,Phase 1 - Normal Load 1-13,text,true,,345,536,18,18,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,0
+1768143810899,119,Get Login Page,200,OK,Phase 1 - Normal Load 1-6,text,true,,7745,495,18,18,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143810899,55,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,245,18,18,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143810954,64,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,250,18,18,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768143810906,377,Login,200,OK,Phase 1 - Normal Load 1-16,text,true,,7831,737,18,18,http://localhost:8080/web/index.php/dashboard/index,304,0,1
+1768143810906,305,Login-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,809,470,18,18,http://localhost:8080/web/index.php/auth/validate,304,0,1
+1768143811211,72,Login-1,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,267,18,18,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768143811246,66,Add Candidate,200,OK,Phase 1 - Normal Load 1-2,text,true,,341,533,18,18,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768143811254,66,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-9,text,true,,6631,261,18,18,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,0
+1768143811468,119,Get Login Page,200,OK,Phase 1 - Normal Load 1-12,text,true,,7745,495,19,19,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768143811468,52,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,245,19,19,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143811520,67,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,250,19,19,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143811475,159,Login,200,OK,Phase 1 - Normal Load 1-5,text,true,,8443,882,19,19,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143811475,45,Login-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,698,353,19,19,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768143811520,46,Login-1,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,262,19,19,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143811566,68,Login-2,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,267,19,19,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143811776,79,Add Candidate,200,OK,Phase 1 - Normal Load 1-8,text,true,,333,525,19,19,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768143811787,79,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-15,text,true,,6631,261,19,19,http://localhost:8080/web/index.php/recruitment/viewCandidates,79,0,1
+1768143811857,48,Get Login Page,200,OK,Phase 1 - Normal Load 1-18,text,true,,3764,198,19,19,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143811832,113,Get Login Page,200,OK,Phase 1 - Normal Load 1-1,text,true,,7745,495,19,19,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143811832,54,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,245,19,19,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143811886,59,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,250,19,19,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143812061,156,Login,200,OK,Phase 1 - Normal Load 1-11,text,true,,8443,882,19,19,http://localhost:8080/web/index.php/dashboard/index,42,0,1
+1768143812061,43,Login-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,698,353,19,19,http://localhost:8080/web/index.php/auth/validate,42,0,1
+1768143812104,45,Login-1,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,262,19,19,http://localhost:8080/web/index.php/auth/login,44,0,0
+1768143812149,68,Login-2,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,267,19,19,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143812200,67,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-4,text,true,,6631,261,19,19,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,0
+1768143812380,108,Add Candidate,200,OK,Phase 1 - Normal Load 1-14,text,true,,338,527,19,19,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,108,0,0
+1768143812326,180,Get Login Page,200,OK,Phase 1 - Normal Load 1-7,text,true,,7745,495,19,19,http://localhost:8080/web/index.php/dashboard/index,95,0,1
+1768143812326,95,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,245,19,19,http://localhost:8080/web/index.php/auth/login,95,0,1
+1768143812421,85,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,250,19,19,http://localhost:8080/web/index.php/dashboard/index,85,0,0
+1768143812689,74,Add Candidate,200,OK,Phase 1 - Normal Load 1-3,text,true,,341,534,19,19,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,73,0,0
+1768143812689,77,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-10,text,true,,6631,261,19,19,http://localhost:8080/web/index.php/recruitment/viewCandidates,76,0,1
+1768143812409,399,Login,200,OK,Phase 1 - Normal Load 1-17,text,true,,7831,728,19,19,http://localhost:8080/web/index.php/dashboard/index,326,0,0
+1768143812409,326,Login-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,809,461,19,19,http://localhost:8080/web/index.php/auth/validate,326,0,0
+1768143812735,73,Login-1,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,267,19,19,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768143812925,117,Get Login Page,200,OK,Phase 1 - Normal Load 1-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768143812925,55,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768143812980,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143813020,149,Login,200,OK,Phase 1 - Normal Load 1-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768143813020,42,Login-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768143813062,45,Login-1,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143813107,62,Login-2,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143813283,99,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,99,0,1
+1768143813321,85,Add Candidate,200,OK,Phase 1 - Normal Load 1-9,text,true,,339,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,85,0,1
+1768143813358,62,Get Login Page,200,OK,Phase 1 - Normal Load 1-19,text,true,,3785,198,20,20,http://localhost:8080/web/index.php/auth/login,61,0,0
+1768143813314,147,Get Login Page,200,OK,Phase 1 - Normal Load 1-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768143813314,65,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,65,0,1
+1768143813380,81,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,80,0,0
+1768143813635,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,0
+1768143813587,162,Login,200,OK,Phase 1 - Normal Load 1-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,1
+1768143813587,42,Login-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,1
+1768143813629,53,Login-1,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768143813682,67,Login-2,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143813867,74,Add Candidate,200,OK,Phase 1 - Normal Load 1-15,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,0
+1768143813856,127,Get Login Page,200,OK,Phase 1 - Normal Load 1-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143813856,61,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768143813917,66,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768143813946,156,Login,200,OK,Phase 1 - Normal Load 1-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143813946,49,Login-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143813995,46,Login-1,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143814041,61,Login-2,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143814218,63,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,0
+1768143813905,391,Login,200,OK,Phase 1 - Normal Load 1-18,text,true,,7831,715,20,20,http://localhost:8080/web/index.php/dashboard/index,313,0,1
+1768143813905,313,Login-0,302,Found,Phase 1 - Normal Load 1-18,text,true,,809,448,20,20,http://localhost:8080/web/index.php/auth/validate,313,0,1
+1768143814218,78,Login-1,200,OK,Phase 1 - Normal Load 1-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,78,0,1
+1768143814268,72,Add Candidate,200,OK,Phase 1 - Normal Load 1-4,text,true,,337,531,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,1
+1768143814489,138,Get Login Page,200,OK,Phase 1 - Normal Load 1-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768143814489,63,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,63,0,0
+1768143814552,75,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768143814506,177,Login,200,OK,Phase 1 - Normal Load 1-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143814506,62,Login-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,61,0,1
+1768143814568,52,Login-1,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143814620,63,Login-2,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143814766,67,Add Candidate,200,OK,Phase 1 - Normal Load 1-10,text,true,,335,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,1
+1768143814764,116,Get Login Page,200,OK,Phase 1 - Normal Load 1-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143814764,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143814812,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143814809,72,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,71,0,0
+1768143814857,50,Get Login Page,200,OK,Phase 1 - Normal Load 1-20,text,true,,3790,198,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143815043,154,Login,200,OK,Phase 1 - Normal Load 1-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768143815043,50,Login-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,50,0,1
+1768143815093,44,Login-1,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,43,0,1
+1768143815137,60,Login-2,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143815170,69,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,0
+1768143815383,68,Add Candidate,200,OK,Phase 1 - Normal Load 1-16,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,1
+1768143815407,110,Get Login Page,200,OK,Phase 1 - Normal Load 1-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143815407,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143815456,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143815462,154,Login,200,OK,Phase 1 - Normal Load 1-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143815462,45,Login-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768143815507,46,Login-1,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143815553,63,Login-2,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143815704,64,Add Candidate,200,OK,Phase 1 - Normal Load 1-5,text,true,,337,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,1
+1768143815421,375,Login,200,OK,Phase 1 - Normal Load 1-19,text,true,,7831,736,20,20,http://localhost:8080/web/index.php/dashboard/index,300,0,0
+1768143815421,301,Login-0,302,Found,Phase 1 - Normal Load 1-19,text,true,,809,469,20,20,http://localhost:8080/web/index.php/auth/validate,300,0,0
+1768143815722,74,Login-1,200,OK,Phase 1 - Normal Load 1-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,0
+1768143815750,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143815942,129,Get Login Page,200,OK,Phase 1 - Normal Load 1-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768143815942,46,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143815988,83,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,83,0,1
+1768143816104,67,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,1
+1768143815988,192,Login,200,OK,Phase 1 - Normal Load 1-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143815988,60,Login-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,60,0,1
+1768143816048,69,Login-1,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,69,0,1
+1768143816117,63,Login-2,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143816281,68,Add Candidate,200,OK,Phase 1 - Normal Load 1-11,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,1
+1768143816297,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,0
+1768143816341,108,Get Login Page,200,OK,Phase 1 - Normal Load 1-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143816341,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143816389,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143816684,64,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,0
+1768143816627,169,Login,200,OK,Phase 1 - Normal Load 1-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143816627,46,Login-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768143816673,57,Login-1,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,56,0,1
+1768143816730,66,Login-2,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143816881,76,Add Candidate,200,OK,Phase 1 - Normal Load 1-17,text,true,,334,528,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,1
+1768143816835,127,Get Login Page,200,OK,Phase 1 - Normal Load 1-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,1
+1768143816835,54,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768143816889,73,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768143816881,175,Login,200,OK,Phase 1 - Normal Load 1-3,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143816881,59,Login-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,59,0,1
+1768143816940,51,Login-1,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143816991,65,Login-2,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768143817197,84,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-13,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,84,0,1
+1768143816907,410,Login,200,OK,Phase 1 - Normal Load 1-20,text,true,,7831,741,20,20,http://localhost:8080/web/index.php/dashboard/index,317,0,1
+1768143816907,317,Login-0,302,Found,Phase 1 - Normal Load 1-20,text,true,,809,474,20,20,http://localhost:8080/web/index.php/auth/validate,317,0,1
+1768143817224,93,Login-1,200,OK,Phase 1 - Normal Load 1-20,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,93,0,1
+1768143817239,79,Add Candidate,200,OK,Phase 1 - Normal Load 1-6,text,true,,332,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768143817452,127,Get Login Page,200,OK,Phase 1 - Normal Load 1-16,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143817452,55,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768143817507,72,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768143817518,173,Login,200,OK,Phase 1 - Normal Load 1-9,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768143817518,42,Login-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768143817616,75,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-2,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,75,0,1
+1768143817561,51,Login-1,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143817613,78,Login-2,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,78,0,0
+1768143817798,79,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-19,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,79,0,0
+1768143817819,80,Add Candidate,200,OK,Phase 1 - Normal Load 1-12,text,true,,334,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,80,0,0
+1768143817770,137,Get Login Page,200,OK,Phase 1 - Normal Load 1-5,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,0
+1768143817770,59,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,58,0,0
+1768143817829,78,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,77,0,0
+1768143818172,72,Add Candidate,200,OK,Phase 1 - Normal Load 1-1,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,0
+1768143818072,174,Login,200,OK,Phase 1 - Normal Load 1-15,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143818072,49,Login-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143818122,47,Login-1,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143818169,77,Login-2,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,77,0,1
+1768143818181,73,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-8,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,72,0,1
+1768143818366,70,Add Candidate,200,OK,Phase 1 - Normal Load 1-18,text,true,,333,526,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,69,0,0
+1768143818350,120,Get Login Page,200,OK,Phase 1 - Normal Load 1-11,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,0
+1768143818350,52,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143818402,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,0
+1768143818450,166,Login,200,OK,Phase 1 - Normal Load 1-4,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143818450,49,Login-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143818499,52,Login-1,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143818552,64,Login-2,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768143818749,63,Add Candidate,200,OK,Phase 1 - Normal Load 1-7,text,true,,336,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,62,0,0
+1768143818796,61,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-14,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768143818959,125,Get Login Page,200,OK,Phase 1 - Normal Load 1-17,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143818959,61,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,61,0,0
+1768143819020,64,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143819057,63,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-3,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768143818963,169,Login,200,OK,Phase 1 - Normal Load 1-10,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,1
+1768143818963,53,Login-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,53,0,1
+1768143819016,51,Login-1,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143819067,65,Login-2,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,0
+1768143819282,78,Add Candidate,200,OK,Phase 1 - Normal Load 1-13,text,true,,334,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,77,0,0
+1768143819319,70,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-20,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,70,0,1
+1768143819319,116,Get Login Page,200,OK,Phase 1 - Normal Load 1-6,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768143819319,56,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768143819375,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143819582,167,Login,200,OK,Phase 1 - Normal Load 1-16,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143819582,43,Login-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143819625,48,Login-1,302,Found,Phase 1 - Normal Load 1-16,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143819673,76,Login-2,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,76,0,1
+1768143819692,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-9,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143819692,76,Add Candidate,200,OK,Phase 1 - Normal Load 1-2,text,true,,340,535,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,1
+1768143819878,70,Add Candidate,200,OK,Phase 1 - Normal Load 1-19,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,0
+1768143819900,121,Get Login Page,200,OK,Phase 1 - Normal Load 1-12,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768143819900,58,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,57,0,1
+1768143819958,63,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768143819907,162,Login,200,OK,Phase 1 - Normal Load 1-5,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143819907,55,Login-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,54,0,1
+1768143819962,45,Login-1,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,44,0,0
+1768143820007,62,Login-2,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143820247,86,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-15,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,85,0,0
+1768143820254,86,Add Candidate,200,OK,Phase 1 - Normal Load 1-8,text,true,,345,540,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,85,0,1
+1768143820245,133,Get Login Page,200,OK,Phase 1 - Normal Load 1-1,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143820245,62,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,62,0,0
+1768143820308,70,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768143820436,120,Get Login Page,200,OK,Phase 1 - Normal Load 1-18,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143820436,51,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-18,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143820487,69,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-18,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,1
+1768143820471,175,Login,200,OK,Phase 1 - Normal Load 1-11,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143820471,54,Login-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,54,0,1
+1768143820525,52,Login-1,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143820577,69,Login-2,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,0
+1768143820616,73,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-4,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768143820858,67,Add Candidate,200,OK,Phase 1 - Normal Load 1-14,text,true,,340,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768143820813,120,Get Login Page,200,OK,Phase 1 - Normal Load 1-7,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143820813,58,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,58,0,1
+1768143820871,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143821120,69,Add Candidate,200,OK,Phase 1 - Normal Load 1-3,text,true,,338,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,69,0,1
+1768143821132,77,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-10,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,77,0,0
+1768143821084,167,Login,200,OK,Phase 1 - Normal Load 1-17,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768143821084,47,Login-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,1
+1768143821131,63,Login-1,302,Found,Phase 1 - Normal Load 1-17,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,63,0,1
+1768143821194,57,Login-2,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768143821390,78,Add Candidate,200,OK,Phase 1 - Normal Load 1-20,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,77,0,0
+1768143821360,119,Get Login Page,200,OK,Phase 1 - Normal Load 1-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143821360,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143821409,70,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768143821436,158,Login,200,OK,Phase 1 - Normal Load 1-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768143821436,50,Login-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,0
+1768143821486,49,Login-1,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768143821535,59,Login-2,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143821749,74,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768143821761,73,Add Candidate,200,OK,Phase 1 - Normal Load 1-9,text,true,,337,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,0
+1768143821770,112,Get Login Page,200,OK,Phase 1 - Normal Load 1-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143821770,55,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768143821825,57,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,1
+1768143821949,128,Get Login Page,200,OK,Phase 1 - Normal Load 1-19,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143821949,54,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-19,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143822003,74,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-19,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768143822070,60,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,60,0,1
+1768143822021,171,Login,200,OK,Phase 1 - Normal Load 1-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768143822021,50,Login-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,50,0,1
+1768143822071,47,Login-1,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143822118,74,Login-2,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,0
+1768143822333,60,Add Candidate,200,OK,Phase 1 - Normal Load 1-15,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,59,0,1
+1768143822341,97,Get Login Page,200,OK,Phase 1 - Normal Load 1-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768143822341,42,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,42,0,0
+1768143822383,55,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768143822380,173,Login,200,OK,Phase 1 - Normal Load 1-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,0
+1768143822380,41,Login-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,0
+1768143822421,44,Login-1,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,43,0,0
+1768143822465,88,Login-2,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,88,0,0
+1768143822647,77,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,77,0,0
+1768143822557,188,Login,200,OK,Phase 1 - Normal Load 1-18,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143822557,56,Login-0,302,Found,Phase 1 - Normal Load 1-18,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,55,0,0
+1768143822613,61,Login-1,302,Found,Phase 1 - Normal Load 1-18,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,61,0,0
+1768143822674,71,Login-2,200,OK,Phase 1 - Normal Load 1-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143822690,71,Add Candidate,200,OK,Phase 1 - Normal Load 1-4,text,true,,334,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,0
+1768143822925,158,Get Login Page,200,OK,Phase 1 - Normal Load 1-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768143822925,76,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,75,0,1
+1768143823001,82,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,82,0,1
+1768143822934,196,Login,200,OK,Phase 1 - Normal Load 1-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768143822934,65,Login-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,65,0,1
+1768143822999,65,Login-1,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,64,0,1
+1768143823064,66,Login-2,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143823211,129,Add Candidate,200,OK,Phase 1 - Normal Load 1-10,text,true,,337,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,129,0,0
+1768143823252,134,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,133,0,0
+1768143823190,203,Get Login Page,200,OK,Phase 1 - Normal Load 1-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768143823190,73,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,72,0,1
+1768143823263,130,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,130,0,0
+1768143823470,124,Get Login Page,200,OK,Phase 1 - Normal Load 1-20,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143823470,62,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-20,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,61,0,0
+1768143823532,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-20,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143823480,156,Login,200,OK,Phase 1 - Normal Load 1-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768143823480,55,Login-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,55,0,1
+1768143823535,45,Login-1,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,44,0,1
+1768143823580,56,Login-2,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768143823594,56,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,56,0,1
+1768143823823,73,Add Candidate,200,OK,Phase 1 - Normal Load 1-16,text,true,,335,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,1
+1768143823835,127,Get Login Page,200,OK,Phase 1 - Normal Load 1-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143823835,59,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,59,0,1
+1768143823894,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143823883,174,Login,200,OK,Phase 1 - Normal Load 1-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768143823883,50,Login-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,0
+1768143823933,57,Login-1,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,56,0,0
+1768143823990,67,Login-2,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768143824131,59,Add Candidate,200,OK,Phase 1 - Normal Load 1-5,text,true,,333,526,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,59,0,0
+1768143824078,155,Login,200,OK,Phase 1 - Normal Load 1-19,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143824078,44,Login-0,302,Found,Phase 1 - Normal Load 1-19,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143824122,46,Login-1,302,Found,Phase 1 - Normal Load 1-19,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,0
+1768143824168,65,Login-2,200,OK,Phase 1 - Normal Load 1-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768143824193,60,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,60,0,1
+1768143824393,121,Get Login Page,200,OK,Phase 1 - Normal Load 1-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768143824393,57,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,57,0,1
+1768143824450,64,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143824440,151,Login,200,OK,Phase 1 - Normal Load 1-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143824440,45,Login-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768143824485,50,Login-1,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143824535,56,Login-2,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768143824554,58,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,1
+1768143824725,71,Add Candidate,200,OK,Phase 1 - Normal Load 1-11,text,true,,341,535,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,1
+1768143824746,64,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,0
+1768143824762,116,Get Login Page,200,OK,Phase 1 - Normal Load 1-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143824762,56,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768143824818,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143825131,60,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,60,0,1
+1768143825084,155,Login,200,OK,Phase 1 - Normal Load 1-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143825084,43,Login-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143825127,51,Login-1,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143825178,61,Login-2,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143825387,61,Add Candidate,200,OK,Phase 1 - Normal Load 1-17,text,true,,343,531,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,61,0,1
+1768143825341,114,Get Login Page,200,OK,Phase 1 - Normal Load 1-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143825341,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143825390,65,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768143825395,159,Login,200,OK,Phase 1 - Normal Load 1-3,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143825395,44,Login-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143825439,52,Login-1,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143825491,63,Login-2,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143825636,61,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-13,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768143825651,65,Add Candidate,200,OK,Phase 1 - Normal Load 1-6,text,true,,333,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,0
+1768143825596,151,Login,200,OK,Phase 1 - Normal Load 1-20,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143825596,43,Login-0,302,Found,Phase 1 - Normal Load 1-20,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143825639,43,Login-1,302,Found,Phase 1 - Normal Load 1-20,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,43,0,0
+1768143825682,65,Login-2,200,OK,Phase 1 - Normal Load 1-20,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768143825897,105,Get Login Page,200,OK,Phase 1 - Normal Load 1-16,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143825897,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143825945,57,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,0
+1768143825964,148,Login,200,OK,Phase 1 - Normal Load 1-9,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,38,0,1
+1768143825964,39,Login-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,38,0,1
+1768143826003,46,Login-1,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143826049,63,Login-2,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143826058,60,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-2,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,60,0,0
+1768143826234,76,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-19,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,76,0,1
+1768143826192,132,Get Login Page,200,OK,Phase 1 - Normal Load 1-5,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143826192,62,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,62,0,1
+1768143826254,70,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,1
+1768143826254,74,Add Candidate,200,OK,Phase 1 - Normal Load 1-12,text,true,,334,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,73,0,1
+1768143826592,69,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-8,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,1
+1768143826515,160,Login,200,OK,Phase 1 - Normal Load 1-15,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,1
+1768143826515,42,Login-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,1
+1768143826557,51,Login-1,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143826608,67,Login-2,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143826612,69,Add Candidate,200,OK,Phase 1 - Normal Load 1-1,text,true,,339,537,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,1
+1768143826811,70,Add Candidate,200,OK,Phase 1 - Normal Load 1-18,text,true,,342,537,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,0
+1768143826796,137,Get Login Page,200,OK,Phase 1 - Normal Load 1-11,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143826796,60,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768143826856,77,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,77,0,0
+1768143826879,157,Login,200,OK,Phase 1 - Normal Load 1-4,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768143826879,53,Login-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,52,0,0
+1768143826932,46,Login-1,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143826978,58,Login-2,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,0
+1768143827192,71,Add Candidate,200,OK,Phase 1 - Normal Load 1-7,text,true,,346,539,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,0
+1768143827239,58,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-14,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,1
+1768143827449,116,Get Login Page,200,OK,Phase 1 - Normal Load 1-17,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768143827449,55,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768143827504,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143827456,156,Login,200,OK,Phase 1 - Normal Load 1-10,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143827456,45,Login-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768143827501,46,Login-1,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143827548,64,Login-2,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143827555,61,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-3,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,0
+1768143827698,58,Add Candidate,200,OK,Phase 1 - Normal Load 1-13,text,true,,345,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,58,0,1
+1768143827747,62,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-20,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768143827717,108,Get Login Page,200,OK,Phase 1 - Normal Load 1-6,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768143827717,47,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143827764,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143828008,150,Login,200,OK,Phase 1 - Normal Load 1-16,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,1
+1768143828008,41,Login-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,1
+1768143828050,46,Login-1,302,Found,Phase 1 - Normal Load 1-16,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143828096,62,Login-2,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143828114,66,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-9,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,1
+1768143828119,62,Add Candidate,200,OK,Phase 1 - Normal Load 1-2,text,true,,342,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,62,0,0
+1768143828312,83,Add Candidate,200,OK,Phase 1 - Normal Load 1-19,text,true,,340,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,83,0,0
+1768143828328,122,Get Login Page,200,OK,Phase 1 - Normal Load 1-12,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143828328,62,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,62,0,0
+1768143828390,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143828324,174,Login,200,OK,Phase 1 - Normal Load 1-5,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143828324,61,Login-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,61,0,1
+1768143828385,51,Login-1,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143828436,62,Login-2,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143828662,83,Add Candidate,200,OK,Phase 1 - Normal Load 1-8,text,true,,336,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,1
+1768143828675,84,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-15,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,83,0,1
+1768143828681,127,Get Login Page,200,OK,Phase 1 - Normal Load 1-1,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143828681,66,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,66,0,1
+1768143828747,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143828882,119,Get Login Page,200,OK,Phase 1 - Normal Load 1-18,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768143828882,50,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-18,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143828933,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-18,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143829037,56,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-4,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,55,0,0
+1768143828934,159,Login,200,OK,Phase 1 - Normal Load 1-11,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768143828934,46,Login-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,46,0,1
+1768143828981,51,Login-1,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143829032,61,Login-2,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143829263,118,Get Login Page,200,OK,Phase 1 - Normal Load 1-7,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768143829263,50,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143829313,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143829297,86,Add Candidate,200,OK,Phase 1 - Normal Load 1-14,text,true,,343,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,86,0,1
+1768143829612,70,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-10,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,0
+1768143829617,79,Add Candidate,200,OK,Phase 1 - Normal Load 1-3,text,true,,340,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,0
+1768143829566,168,Login,200,OK,Phase 1 - Normal Load 1-17,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143829566,44,Login-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143829611,54,Login-1,302,Found,Phase 1 - Normal Load 1-17,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768143829665,69,Login-2,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143829757,108,Get Login Page,200,OK,Phase 1 - Normal Load 1-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143829757,46,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143829803,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143829809,62,Add Candidate,200,OK,Phase 1 - Normal Load 1-20,text,true,,337,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,61,0,1
+1768143829826,152,Login,200,OK,Phase 1 - Normal Load 1-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768143829826,48,Login-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,0
+1768143829874,46,Login-1,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143829920,58,Login-2,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,0
+1768143830159,78,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,77,0,0
+1768143830180,75,Add Candidate,200,OK,Phase 1 - Normal Load 1-9,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,1
+1768143830181,122,Get Login Page,200,OK,Phase 1 - Normal Load 1-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143830181,61,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,61,0,1
+1768143830242,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143830396,121,Get Login Page,200,OK,Phase 1 - Normal Load 1-19,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143830396,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-19,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143830445,72,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-19,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,72,0,0
+1768143830498,67,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,0
+1768143830450,162,Login,200,OK,Phase 1 - Normal Load 1-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,0
+1768143830450,46,Login-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,46,0,0
+1768143830496,54,Login-1,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143830550,62,Login-2,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143830760,61,Add Candidate,200,OK,Phase 1 - Normal Load 1-15,text,true,,339,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,61,0,1
+1768143830746,114,Get Login Page,200,OK,Phase 1 - Normal Load 1-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,0
+1768143830746,46,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,46,0,0
+1768143830792,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143830809,151,Login,200,OK,Phase 1 - Normal Load 1-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768143830809,47,Login-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,0
+1768143830856,47,Login-1,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143830903,57,Login-2,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768143831093,70,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,1
+1768143831093,70,Add Candidate,200,OK,Phase 1 - Normal Load 1-4,text,true,,335,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,1
+1768143831002,163,Login,200,OK,Phase 1 - Normal Load 1-18,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,0
+1768143831002,46,Login-0,302,Found,Phase 1 - Normal Load 1-18,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,0
+1768143831048,51,Login-1,302,Found,Phase 1 - Normal Load 1-18,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143831099,66,Login-2,200,OK,Phase 1 - Normal Load 1-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143831384,116,Get Login Page,200,OK,Phase 1 - Normal Load 1-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143831384,56,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768143831440,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143831382,170,Login,200,OK,Phase 1 - Normal Load 1-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,1
+1768143831382,53,Login-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,53,0,1
+1768143831435,52,Login-1,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143831487,65,Login-2,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768143831682,70,Add Candidate,200,OK,Phase 1 - Normal Load 1-10,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,1
+1768143831734,62,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768143831697,112,Get Login Page,200,OK,Phase 1 - Normal Load 1-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,1
+1768143831697,53,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768143831750,59,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143831872,106,Get Login Page,200,OK,Phase 1 - Normal Load 1-20,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,0
+1768143831872,46,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-20,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143831918,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-20,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143831866,150,Login,200,OK,Phase 1 - Normal Load 1-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143831866,44,Login-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143831910,44,Login-1,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,44,0,0
+1768143831954,62,Login-2,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143831978,63,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768143832240,67,Add Candidate,200,OK,Phase 1 - Normal Load 1-16,text,true,,333,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,0
+1768143832256,111,Get Login Page,200,OK,Phase 1 - Normal Load 1-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143832256,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143832305,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143832304,153,Login,200,OK,Phase 1 - Normal Load 1-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143832304,44,Login-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143832348,50,Login-1,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143832398,59,Login-2,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143832566,71,Add Candidate,200,OK,Phase 1 - Normal Load 1-5,text,true,,345,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,0
+1768143832612,67,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143832518,166,Login,200,OK,Phase 1 - Normal Load 1-19,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143832518,44,Login-0,302,Found,Phase 1 - Normal Load 1-19,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143832563,55,Login-1,302,Found,Phase 1 - Normal Load 1-19,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768143832618,66,Login-2,200,OK,Phase 1 - Normal Load 1-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768143832822,117,Get Login Page,200,OK,Phase 1 - Normal Load 1-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768143832822,51,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143832873,66,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143832961,63,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768143832860,167,Login,200,OK,Phase 1 - Normal Load 1-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768143832860,52,Login-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,52,0,1
+1768143832912,46,Login-1,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143832958,69,Login-2,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143833164,81,Add Candidate,200,OK,Phase 1 - Normal Load 1-11,text,true,,341,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,81,0,1
+1768143833166,84,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,83,0,1
+1768143833164,161,Get Login Page,200,OK,Phase 1 - Normal Load 1-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143833164,64,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,63,0,1
+1768143833228,97,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,97,0,0
+1768143833553,56,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,56,0,0
+1768143833500,151,Login,200,OK,Phase 1 - Normal Load 1-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143833500,44,Login-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143833545,45,Login-1,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,44,0,0
+1768143833590,61,Login-2,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143833796,85,Add Candidate,200,OK,Phase 1 - Normal Load 1-17,text,true,,333,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,84,0,1
+1768143833756,125,Get Login Page,200,OK,Phase 1 - Normal Load 1-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143833756,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143833805,76,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,0
+1768143833809,164,Login,200,OK,Phase 1 - Normal Load 1-3,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143833809,55,Login-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,55,0,0
+1768143833864,51,Login-1,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143833915,58,Login-2,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143834025,80,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-13,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,80,0,1
+1768143834041,89,Add Candidate,200,OK,Phase 1 - Normal Load 1-6,text,true,,338,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,89,0,1
+1768143833979,179,Login,200,OK,Phase 1 - Normal Load 1-20,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143833979,44,Login-0,302,Found,Phase 1 - Normal Load 1-20,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143834023,69,Login-1,302,Found,Phase 1 - Normal Load 1-20,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,69,0,1
+1768143834092,66,Login-2,200,OK,Phase 1 - Normal Load 1-20,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143834308,108,Get Login Page,200,OK,Phase 1 - Normal Load 1-16,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768143834308,47,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143834355,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143834457,56,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-2,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,55,0,1
+1768143834369,145,Login,200,OK,Phase 1 - Normal Load 1-9,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,40,0,0
+1768143834369,40,Login-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,40,0,0
+1768143834409,46,Login-1,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143834455,59,Login-2,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143834680,78,Add Candidate,200,OK,Phase 1 - Normal Load 1-12,text,true,,341,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,77,0,1
+1768143834639,122,Get Login Page,200,OK,Phase 1 - Normal Load 1-5,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768143834639,53,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143834692,69,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143834685,79,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-19,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,79,0,1
+1768143835028,69,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-8,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,0
+1768143835025,75,Add Candidate,200,OK,Phase 1 - Normal Load 1-1,text,true,,339,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,75,0,1
+1768143834940,163,Login,200,OK,Phase 1 - Normal Load 1-15,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143834940,44,Login-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143834984,51,Login-1,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143835035,68,Login-2,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143835251,73,Add Candidate,200,OK,Phase 1 - Normal Load 1-18,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,0
+1768143835251,118,Get Login Page,200,OK,Phase 1 - Normal Load 1-11,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768143835251,50,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143835301,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143835326,150,Login,200,OK,Phase 1 - Normal Load 1-4,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143835326,46,Login-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768143835372,48,Login-1,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143835420,56,Login-2,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768143835610,79,Add Candidate,200,OK,Phase 1 - Normal Load 1-7,text,true,,337,531,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,1
+1768143835652,74,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-14,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,0
+1768143835881,160,Get Login Page,200,OK,Phase 1 - Normal Load 1-17,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,85,0,1
+1768143835881,85,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,85,0,1
+1768143835966,75,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768143835974,75,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-3,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,1
+1768143835882,201,Login,200,OK,Phase 1 - Normal Load 1-10,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143835882,71,Login-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,71,0,1
+1768143835954,57,Login-1,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,57,0,0
+1768143836012,71,Login-2,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768143836107,102,Add Candidate,200,OK,Phase 1 - Normal Load 1-13,text,true,,335,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,102,0,1
+1768143836159,81,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-20,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,80,0,1
+1768143836131,134,Get Login Page,200,OK,Phase 1 - Normal Load 1-6,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143836131,64,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,63,0,1
+1768143836195,70,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,0
+1768143836418,168,Login,200,OK,Phase 1 - Normal Load 1-16,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,0
+1768143836418,44,Login-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,0
+1768143836463,45,Login-1,302,Found,Phase 1 - Normal Load 1-16,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143836508,78,Login-2,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,78,0,1
+1768143836522,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-9,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,0
+1768143836522,80,Add Candidate,200,OK,Phase 1 - Normal Load 1-2,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,80,0,0
+1768143836765,68,Add Candidate,200,OK,Phase 1 - Normal Load 1-19,text,true,,337,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,0
+1768143836759,120,Get Login Page,200,OK,Phase 1 - Normal Load 1-12,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,0
+1768143836759,58,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,57,0,0
+1768143836817,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143836761,153,Login,200,OK,Phase 1 - Normal Load 1-5,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143836761,51,Login-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,51,0,1
+1768143836812,46,Login-1,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143836858,56,Login-2,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768143837098,70,Add Candidate,200,OK,Phase 1 - Normal Load 1-8,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,69,0,0
+1768143837104,67,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-15,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143837101,112,Get Login Page,200,OK,Phase 1 - Normal Load 1-1,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768143837101,50,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143837151,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143837326,133,Get Login Page,200,OK,Phase 1 - Normal Load 1-18,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143837326,59,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-18,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,59,0,0
+1768143837385,74,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-18,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768143837476,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-4,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,1
+1768143837370,180,Login,200,OK,Phase 1 - Normal Load 1-11,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768143837370,52,Login-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,52,0,0
+1768143837423,52,Login-1,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143837475,75,Login-2,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768143837727,61,Add Candidate,200,OK,Phase 1 - Normal Load 1-14,text,true,,334,528,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,61,0,0
+1768143837690,119,Get Login Page,200,OK,Phase 1 - Normal Load 1-7,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768143837690,56,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768143837746,63,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143838049,67,Add Candidate,200,OK,Phase 1 - Normal Load 1-3,text,true,,332,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768143838083,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-10,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,0
+1768143838042,156,Login,200,OK,Phase 1 - Normal Load 1-17,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768143838042,47,Login-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,1
+1768143838089,49,Login-1,302,Found,Phase 1 - Normal Load 1-17,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143838138,60,Login-2,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143838246,69,Add Candidate,200,OK,Phase 1 - Normal Load 1-20,text,true,,334,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,0
+1768143838210,120,Get Login Page,200,OK,Phase 1 - Normal Load 1-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143838210,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143838259,71,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768143838265,156,Login,200,OK,Phase 1 - Normal Load 1-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143838265,44,Login-0,302,Found,Phase 1 - Normal Load 1-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143838309,51,Login-1,302,Found,Phase 1 - Normal Load 1-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143838361,60,Login-2,200,OK,Phase 1 - Normal Load 1-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143838587,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,0
+1768143838588,73,Add Candidate,200,OK,Phase 1 - Normal Load 1-9,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,0
+1768143838603,115,Get Login Page,200,OK,Phase 1 - Normal Load 1-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768143838603,53,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143838656,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143838835,118,Get Login Page,200,OK,Phase 1 - Normal Load 1-19,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143838835,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-19,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143838883,70,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-19,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768143838915,73,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,0
+1768143838880,162,Login,200,OK,Phase 1 - Normal Load 1-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768143838880,49,Login-0,302,Found,Phase 1 - Normal Load 1-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,0
+1768143838929,54,Login-1,302,Found,Phase 1 - Normal Load 1-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143838983,59,Login-2,200,OK,Phase 1 - Normal Load 1-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143839172,64,Add Candidate,200,OK,Phase 1 - Normal Load 1-15,text,true,,333,526,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,0
+1768143839169,113,Get Login Page,200,OK,Phase 1 - Normal Load 1-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143839169,51,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143839220,62,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143839214,155,Login,200,OK,Phase 1 - Normal Load 1-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143839214,49,Login-0,302,Found,Phase 1 - Normal Load 1-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143839263,47,Login-1,302,Found,Phase 1 - Normal Load 1-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143839310,59,Login-2,200,OK,Phase 1 - Normal Load 1-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143839542,82,Add Candidate,200,OK,Phase 1 - Normal Load 1-4,text,true,,336,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,81,0,1
+1768143839551,77,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,77,0,1
+1768143839460,172,Login,200,OK,Phase 1 - Normal Load 1-18,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,0
+1768143839460,44,Login-0,302,Found,Phase 1 - Normal Load 1-18,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,0
+1768143839504,54,Login-1,302,Found,Phase 1 - Normal Load 1-18,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768143839559,73,Login-2,200,OK,Phase 1 - Normal Load 1-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768143839790,121,Get Login Page,200,OK,Phase 1 - Normal Load 1-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,0
+1768143839790,55,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768143839845,66,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768143839810,154,Login,200,OK,Phase 1 - Normal Load 1-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143839810,49,Login-0,302,Found,Phase 1 - Normal Load 1-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143839859,45,Login-1,302,Found,Phase 1 - Normal Load 1-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143839904,60,Login-2,200,OK,Phase 1 - Normal Load 1-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143840152,82,Add Candidate,200,OK,Phase 1 - Normal Load 1-10,text,true,,334,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,0
+1768143840117,125,Get Login Page,200,OK,Phase 1 - Normal Load 1-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,0
+1768143840117,51,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143840168,74,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768143840198,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,0
+1768143840315,114,Get Login Page,200,OK,Phase 1 - Normal Load 1-20,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143840315,49,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-20,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143840365,64,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-20,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,0
+1768143840421,57,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,57,0,1
+1768143840331,150,Login,200,OK,Phase 1 - Normal Load 1-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143840331,43,Login-0,302,Found,Phase 1 - Normal Load 1-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143840374,49,Login-1,302,Found,Phase 1 - Normal Load 1-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143840423,58,Login-2,200,OK,Phase 1 - Normal Load 1-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768143840656,87,Add Candidate,200,OK,Phase 1 - Normal Load 1-16,text,true,,340,535,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,87,0,0
+1768143840662,127,Get Login Page,200,OK,Phase 1 - Normal Load 1-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,0
+1768143840662,57,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,57,0,0
+1768143840719,70,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768143840719,163,Login,200,OK,Phase 1 - Normal Load 1-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768143840719,53,Login-0,302,Found,Phase 1 - Normal Load 1-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,52,0,1
+1768143840772,47,Login-1,302,Found,Phase 1 - Normal Load 1-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143840819,63,Login-2,200,OK,Phase 1 - Normal Load 1-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143840989,76,Add Candidate,200,OK,Phase 1 - Normal Load 1-5,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,75,0,0
+1768143841042,66,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,1
+1768143840953,157,Login,200,OK,Phase 1 - Normal Load 1-19,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143840953,43,Login-0,302,Found,Phase 1 - Normal Load 1-19,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143840996,54,Login-1,302,Found,Phase 1 - Normal Load 1-19,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768143841050,60,Login-2,200,OK,Phase 1 - Normal Load 1-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143841253,122,Get Login Page,200,OK,Phase 1 - Normal Load 1-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143841253,52,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143841305,70,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768143841370,63,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768143841283,167,Login,200,OK,Phase 1 - Normal Load 1-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768143841283,50,Login-0,302,Found,Phase 1 - Normal Load 1-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,50,0,1
+1768143841333,55,Login-1,302,Found,Phase 1 - Normal Load 1-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768143841388,62,Login-2,200,OK,Phase 1 - Normal Load 1-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143841629,59,Add Candidate,200,OK,Phase 1 - Normal Load 1-11,text,true,,345,540,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,59,0,1
+1768143841633,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,1
+1768143841625,111,Get Login Page,200,OK,Phase 1 - Normal Load 1-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,0
+1768143841625,51,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143841676,60,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143841965,70,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,70,0,0
+1768143841913,169,Login,200,OK,Phase 1 - Normal Load 1-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143841913,44,Login-0,302,Found,Phase 1 - Normal Load 1-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143841957,56,Login-1,302,Found,Phase 1 - Normal Load 1-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,56,0,0
+1768143842013,69,Login-2,200,OK,Phase 1 - Normal Load 1-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,1
+1768143842267,83,Add Candidate,200,OK,Phase 1 - Normal Load 1-17,text,true,,340,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,0
+1768143842236,119,Get Login Page,200,OK,Phase 1 - Normal Load 1-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,0
+1768143842236,47,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,46,0,0
+1768143842283,72,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768143842248,164,Login,200,OK,Phase 1 - Normal Load 1-3,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143842248,51,Login-0,302,Found,Phase 1 - Normal Load 1-3,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,51,0,1
+1768143842299,53,Login-1,302,Found,Phase 1 - Normal Load 1-3,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143842352,60,Login-2,200,OK,Phase 1 - Normal Load 1-3,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143842479,67,Add Candidate,200,OK,Phase 1 - Normal Load 1-6,text,true,,338,530,19,19,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,0
+1768143842481,72,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-13,text,true,,6631,261,18,18,http://localhost:8080/web/index.php/recruitment/viewCandidates,71,0,1
+1768143842430,169,Login,200,OK,Phase 1 - Normal Load 1-20,text,true,,8443,882,17,17,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768143842430,46,Login-0,302,Found,Phase 1 - Normal Load 1-20,text,true,,698,353,17,17,http://localhost:8080/web/index.php/auth/validate,46,0,1
+1768143842476,56,Login-1,302,Found,Phase 1 - Normal Load 1-20,text,true,,723,262,17,17,http://localhost:8080/web/index.php/auth/login,56,0,0
+1768143842532,67,Login-2,200,OK,Phase 1 - Normal Load 1-20,text,true,,7022,267,17,17,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143842762,115,Get Login Page,200,OK,Phase 1 - Normal Load 1-16,text,true,,7745,495,16,16,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143842762,54,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-16,text,true,,723,245,16,16,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143842816,61,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-16,text,true,,7022,250,16,16,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143842882,65,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-2,text,true,,6631,261,15,15,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,1
+1768143842790,164,Login,200,OK,Phase 1 - Normal Load 1-9,text,true,,8443,882,14,14,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143842790,50,Login-0,302,Found,Phase 1 - Normal Load 1-9,text,true,,698,353,14,14,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143842840,51,Login-1,302,Found,Phase 1 - Normal Load 1-9,text,true,,723,262,14,14,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143842891,63,Login-2,200,OK,Phase 1 - Normal Load 1-9,text,true,,7022,267,14,14,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143843065,108,Get Login Page,200,OK,Phase 1 - Normal Load 1-5,text,true,,7745,495,13,13,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768143843065,45,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-5,text,true,,723,245,13,13,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143843110,63,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-5,text,true,,7022,250,13,13,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143843109,67,Add Candidate,200,OK,Phase 1 - Normal Load 1-12,text,true,,338,532,12,12,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,0
+1768143843111,68,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-19,text,true,,6631,261,11,11,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143843434,94,Add Candidate,200,OK,Phase 1 - Normal Load 1-1,text,true,,337,525,10,10,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,94,0,0
+1768143843450,83,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-8,text,true,,6631,261,10,10,http://localhost:8080/web/index.php/recruitment/viewCandidates,82,0,1
+1768143843376,197,Login,200,OK,Phase 1 - Normal Load 1-15,text,true,,8443,882,8,8,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768143843376,56,Login-0,302,Found,Phase 1 - Normal Load 1-15,text,true,,698,353,8,8,http://localhost:8080/web/index.php/auth/validate,55,0,1
+1768143843432,74,Login-1,302,Found,Phase 1 - Normal Load 1-15,text,true,,723,262,8,8,http://localhost:8080/web/index.php/auth/login,73,0,0
+1768143843506,67,Login-2,200,OK,Phase 1 - Normal Load 1-15,text,true,,7022,267,8,8,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143843699,64,Add Candidate,200,OK,Phase 1 - Normal Load 1-18,text,true,,339,534,7,7,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,0
+1768143843688,118,Get Login Page,200,OK,Phase 1 - Normal Load 1-11,text,true,,7745,495,6,6,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143843688,50,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-11,text,true,,723,245,6,6,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143843738,68,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-11,text,true,,7022,250,6,6,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143843737,154,Login,200,OK,Phase 1 - Normal Load 1-4,text,true,,8443,882,5,5,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143843737,51,Login-0,302,Found,Phase 1 - Normal Load 1-4,text,true,,698,353,5,5,http://localhost:8080/web/index.php/auth/validate,51,0,1
+1768143843788,46,Login-1,302,Found,Phase 1 - Normal Load 1-4,text,true,,723,262,5,5,http://localhost:8080/web/index.php/auth/login,46,0,0
+1768143843834,57,Login-2,200,OK,Phase 1 - Normal Load 1-4,text,true,,7022,267,5,5,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768143844040,68,Add Candidate,200,OK,Phase 1 - Normal Load 1-7,text,true,,334,527,4,4,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,1
+1768143844083,59,Navigate to Recruitment,200,OK,Phase 1 - Normal Load 1-14,text,true,,6631,261,3,3,http://localhost:8080/web/index.php/recruitment/viewCandidates,59,0,1
+1768143844351,114,Get Login Page,200,OK,Phase 1 - Normal Load 1-17,text,true,,7745,495,2,2,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768143844351,48,Get Login Page-0,302,Found,Phase 1 - Normal Load 1-17,text,true,,723,245,2,2,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143844399,66,Get Login Page-1,200,OK,Phase 1 - Normal Load 1-17,text,true,,7022,250,2,2,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768143844356,157,Login,200,OK,Phase 1 - Normal Load 1-10,text,true,,8443,882,1,1,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143844356,44,Login-0,302,Found,Phase 1 - Normal Load 1-10,text,true,,698,353,1,1,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143844400,48,Login-1,302,Found,Phase 1 - Normal Load 1-10,text,true,,723,262,1,1,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143844448,65,Login-2,200,OK,Phase 1 - Normal Load 1-10,text,true,,7022,267,1,1,http://localhost:8080/web/index.php/dashboard/index,65,0,1

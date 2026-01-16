@@ -1,0 +1,913 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1768143967719,47,Get Login Page,200,OK,Phase 3 - Recovery 3-1,text,true,,3779,198,2,2,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768143969219,49,Get Login Page,200,OK,Phase 3 - Recovery 3-2,text,true,,3768,198,3,3,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143969767,365,Login,200,OK,Phase 3 - Recovery 3-1,text,true,,7831,730,3,3,http://localhost:8080/web/index.php/dashboard/index,298,0,0
+1768143969767,299,Login-0,302,Found,Phase 3 - Recovery 3-1,text,true,,809,463,3,3,http://localhost:8080/web/index.php/auth/validate,298,0,0
+1768143970066,66,Login-1,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,267,3,3,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768143970721,52,Get Login Page,200,OK,Phase 3 - Recovery 3-3,text,true,,3770,198,4,4,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143971269,373,Login,200,OK,Phase 3 - Recovery 3-2,text,true,,7831,719,4,4,http://localhost:8080/web/index.php/dashboard/index,304,0,1
+1768143971269,304,Login-0,302,Found,Phase 3 - Recovery 3-2,text,true,,809,452,4,4,http://localhost:8080/web/index.php/auth/validate,304,0,1
+1768143971573,69,Login-1,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,267,4,4,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143972134,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-1,text,true,,6631,261,5,5,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143972220,45,Get Login Page,200,OK,Phase 3 - Recovery 3-4,text,true,,3781,198,5,5,http://localhost:8080/web/index.php/auth/login,44,0,0
+1768143972774,388,Login,200,OK,Phase 3 - Recovery 3-3,text,true,,7831,721,5,5,http://localhost:8080/web/index.php/dashboard/index,319,0,0
+1768143972774,319,Login-0,302,Found,Phase 3 - Recovery 3-3,text,true,,809,454,5,5,http://localhost:8080/web/index.php/auth/validate,319,0,0
+1768143973094,68,Login-1,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,267,5,5,http://localhost:8080/web/index.php/dashboard/index,68,0,0
+1768143973643,60,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-2,text,true,,6631,261,6,6,http://localhost:8080/web/index.php/recruitment/viewCandidates,60,0,0
+1768143973721,45,Get Login Page,200,OK,Phase 3 - Recovery 3-5,text,true,,3788,198,6,6,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143974203,64,Add Candidate,200,OK,Phase 3 - Recovery 3-1,text,true,,332,527,6,6,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,0
+1768143974265,372,Login,200,OK,Phase 3 - Recovery 3-4,text,true,,7831,732,6,6,http://localhost:8080/web/index.php/dashboard/index,301,0,1
+1768143974265,301,Login-0,302,Found,Phase 3 - Recovery 3-4,text,true,,809,465,6,6,http://localhost:8080/web/index.php/auth/validate,301,0,1
+1768143974566,71,Login-1,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,267,6,6,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143975163,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-3,text,true,,6631,261,7,7,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143975220,48,Get Login Page,200,OK,Phase 3 - Recovery 3-6,text,true,,3762,198,7,7,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143975704,66,Add Candidate,200,OK,Phase 3 - Recovery 3-2,text,true,,334,529,7,7,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,0
+1768143975768,386,Login,200,OK,Phase 3 - Recovery 3-5,text,true,,7831,739,7,7,http://localhost:8080/web/index.php/dashboard/index,314,0,1
+1768143975768,315,Login-0,302,Found,Phase 3 - Recovery 3-5,text,true,,809,472,7,7,http://localhost:8080/web/index.php/auth/validate,314,0,1
+1768143976083,71,Login-1,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,267,7,7,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768143976268,109,Get Login Page,200,OK,Phase 3 - Recovery 3-1,text,true,,7745,495,8,8,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143976268,49,Get Login Page-0,302,Found,Phase 3 - Recovery 3-1,text,true,,723,245,8,8,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143976317,60,Get Login Page-1,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,250,8,8,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143976637,65,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-4,text,true,,6631,261,8,8,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,1
+1768143976720,46,Get Login Page,200,OK,Phase 3 - Recovery 3-7,text,true,,3767,198,8,8,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143977231,67,Add Candidate,200,OK,Phase 3 - Recovery 3-3,text,true,,339,533,8,8,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,1
+1768143977269,378,Login,200,OK,Phase 3 - Recovery 3-6,text,true,,7831,713,8,8,http://localhost:8080/web/index.php/dashboard/index,298,0,1
+1768143977269,299,Login-0,302,Found,Phase 3 - Recovery 3-6,text,true,,809,446,8,8,http://localhost:8080/web/index.php/auth/validate,298,0,1
+1768143977568,79,Login-1,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,267,8,8,http://localhost:8080/web/index.php/dashboard/index,79,0,1
+1768143977771,110,Get Login Page,200,OK,Phase 3 - Recovery 3-2,text,true,,7745,495,9,9,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768143977771,47,Get Login Page-0,302,Found,Phase 3 - Recovery 3-2,text,true,,723,245,9,9,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143977818,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,250,9,9,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143978155,72,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-5,text,true,,6631,261,9,9,http://localhost:8080/web/index.php/recruitment/viewCandidates,72,0,1
+1768143978220,47,Get Login Page,200,OK,Phase 3 - Recovery 3-8,text,true,,3788,198,9,9,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143978379,162,Login,200,OK,Phase 3 - Recovery 3-1,text,true,,8443,882,9,9,http://localhost:8080/web/index.php/dashboard/index,43,0,0
+1768143978379,43,Login-0,302,Found,Phase 3 - Recovery 3-1,text,true,,698,353,9,9,http://localhost:8080/web/index.php/auth/validate,43,0,0
+1768143978423,51,Login-1,302,Found,Phase 3 - Recovery 3-1,text,true,,723,262,9,9,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143978474,67,Login-2,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,267,9,9,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143978703,64,Add Candidate,200,OK,Phase 3 - Recovery 3-4,text,true,,333,526,9,9,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,0
+1768143978767,390,Login,200,OK,Phase 3 - Recovery 3-7,text,true,,7831,718,9,9,http://localhost:8080/web/index.php/dashboard/index,319,0,2
+1768143978767,319,Login-0,302,Found,Phase 3 - Recovery 3-7,text,true,,809,451,9,9,http://localhost:8080/web/index.php/auth/validate,319,0,2
+1768143979087,70,Login-1,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,267,9,9,http://localhost:8080/web/index.php/dashboard/index,69,0,0
+1768143979299,112,Get Login Page,200,OK,Phase 3 - Recovery 3-3,text,true,,7745,495,10,10,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143979299,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-3,text,true,,723,245,10,10,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143979350,61,Get Login Page-1,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,250,10,10,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143979648,77,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-6,text,true,,6631,261,10,10,http://localhost:8080/web/index.php/recruitment/viewCandidates,76,0,1
+1768143979718,47,Get Login Page,200,OK,Phase 3 - Recovery 3-9,text,true,,3785,198,10,10,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143979883,167,Login,200,OK,Phase 3 - Recovery 3-2,text,true,,8443,882,10,10,http://localhost:8080/web/index.php/dashboard/index,51,0,0
+1768143979883,51,Login-0,302,Found,Phase 3 - Recovery 3-2,text,true,,698,353,10,10,http://localhost:8080/web/index.php/auth/validate,51,0,0
+1768143979934,51,Login-1,302,Found,Phase 3 - Recovery 3-2,text,true,,723,262,10,10,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143979985,65,Login-2,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,267,10,10,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768143980228,70,Add Candidate,200,OK,Phase 3 - Recovery 3-5,text,true,,336,529,10,10,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,69,0,1
+1768143980542,65,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-1,text,true,,6631,261,10,10,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,1
+1768143980267,392,Login,200,OK,Phase 3 - Recovery 3-8,text,true,,7831,739,10,10,http://localhost:8080/web/index.php/dashboard/index,321,0,1
+1768143980267,321,Login-0,302,Found,Phase 3 - Recovery 3-8,text,true,,809,472,10,10,http://localhost:8080/web/index.php/auth/validate,321,0,1
+1768143980588,71,Login-1,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,267,10,10,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143980770,111,Get Login Page,200,OK,Phase 3 - Recovery 3-4,text,true,,7745,495,11,11,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768143980770,47,Get Login Page-0,302,Found,Phase 3 - Recovery 3-4,text,true,,723,245,11,11,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143980817,64,Get Login Page-1,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,250,11,11,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143981157,63,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-7,text,true,,6631,261,11,11,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768143981218,50,Get Login Page,200,OK,Phase 3 - Recovery 3-10,text,true,,3769,198,11,11,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143981412,162,Login,200,OK,Phase 3 - Recovery 3-3,text,true,,8443,882,11,11,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768143981412,51,Login-0,302,Found,Phase 3 - Recovery 3-3,text,true,,698,353,11,11,http://localhost:8080/web/index.php/auth/validate,51,0,1
+1768143981463,49,Login-1,302,Found,Phase 3 - Recovery 3-3,text,true,,723,262,11,11,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768143981512,62,Login-2,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,267,11,11,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143981726,83,Add Candidate,200,OK,Phase 3 - Recovery 3-6,text,true,,334,527,11,11,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,0
+1768143982051,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-2,text,true,,6631,261,11,11,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,0
+1768143981766,385,Login,200,OK,Phase 3 - Recovery 3-9,text,true,,7831,736,11,11,http://localhost:8080/web/index.php/dashboard/index,312,0,1
+1768143981766,313,Login-0,302,Found,Phase 3 - Recovery 3-9,text,true,,809,469,11,11,http://localhost:8080/web/index.php/auth/validate,312,0,1
+1768143982079,72,Login-1,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,267,11,11,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768143982299,120,Get Login Page,200,OK,Phase 3 - Recovery 3-5,text,true,,7745,495,12,12,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768143982299,52,Get Login Page-0,302,Found,Phase 3 - Recovery 3-5,text,true,,723,245,12,12,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143982351,68,Get Login Page-1,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,250,12,12,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143982608,69,Add Candidate,200,OK,Phase 3 - Recovery 3-1,text,true,,340,535,12,12,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,69,0,1
+1768143982661,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-8,text,true,,6631,261,12,12,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,0
+1768143982719,48,Get Login Page,200,OK,Phase 3 - Recovery 3-11,text,true,,3782,198,12,12,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143982881,244,Login,200,OK,Phase 3 - Recovery 3-4,text,true,,8443,882,12,12,http://localhost:8080/web/index.php/dashboard/index,80,0,1
+1768143982881,80,Login-0,302,Found,Phase 3 - Recovery 3-4,text,true,,698,353,12,12,http://localhost:8080/web/index.php/auth/validate,80,0,1
+1768143982961,91,Login-1,302,Found,Phase 3 - Recovery 3-4,text,true,,723,262,12,12,http://localhost:8080/web/index.php/auth/login,90,0,0
+1768143983052,73,Login-2,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,267,12,12,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768143983222,67,Add Candidate,200,OK,Phase 3 - Recovery 3-7,text,true,,339,533,12,12,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768143983578,85,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-3,text,true,,6631,261,12,12,http://localhost:8080/web/index.php/recruitment/viewCandidates,85,0,0
+1768143983270,427,Login,200,OK,Phase 3 - Recovery 3-10,text,true,,7831,720,12,12,http://localhost:8080/web/index.php/dashboard/index,350,0,1
+1768143983270,351,Login-0,302,Found,Phase 3 - Recovery 3-10,text,true,,809,453,12,12,http://localhost:8080/web/index.php/auth/validate,350,0,1
+1768143983621,76,Login-1,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,267,12,12,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768143983809,121,Get Login Page,200,OK,Phase 3 - Recovery 3-6,text,true,,7745,495,13,13,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768143983809,53,Get Login Page-0,302,Found,Phase 3 - Recovery 3-6,text,true,,723,245,13,13,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143983862,68,Get Login Page-1,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,250,13,13,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143984115,83,Add Candidate,200,OK,Phase 3 - Recovery 3-2,text,true,,345,540,13,13,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,1
+1768143984153,84,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-9,text,true,,6631,261,13,13,http://localhost:8080/web/index.php/recruitment/viewCandidates,84,0,0
+1768143984233,48,Get Login Page,200,OK,Phase 3 - Recovery 3-12,text,true,,3779,198,13,13,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143984434,168,Login,200,OK,Phase 3 - Recovery 3-5,text,true,,8443,882,13,13,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143984434,54,Login-0,302,Found,Phase 3 - Recovery 3-5,text,true,,698,353,13,13,http://localhost:8080/web/index.php/auth/validate,54,0,1
+1768143984488,52,Login-1,302,Found,Phase 3 - Recovery 3-5,text,true,,723,262,13,13,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768143984540,62,Login-2,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,267,13,13,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143984678,123,Get Login Page,200,OK,Phase 3 - Recovery 3-1,text,true,,7745,495,13,13,http://localhost:8080/web/index.php/dashboard/index,54,0,0
+1768143984678,54,Get Login Page-0,302,Found,Phase 3 - Recovery 3-1,text,true,,723,245,13,13,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768143984732,69,Get Login Page-1,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,250,13,13,http://localhost:8080/web/index.php/dashboard/index,69,0,1
+1768143984746,77,Add Candidate,200,OK,Phase 3 - Recovery 3-8,text,true,,340,533,13,13,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,77,0,1
+1768143984777,373,Login,200,OK,Phase 3 - Recovery 3-11,text,true,,7831,733,13,13,http://localhost:8080/web/index.php/dashboard/index,305,0,1
+1768143984777,306,Login-0,302,Found,Phase 3 - Recovery 3-11,text,true,,809,466,13,13,http://localhost:8080/web/index.php/auth/validate,305,0,1
+1768143985083,67,Login-1,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,267,13,13,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768143985135,62,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-4,text,true,,6631,261,13,13,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768143985290,107,Get Login Page,200,OK,Phase 3 - Recovery 3-7,text,true,,7745,495,14,14,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143985290,49,Get Login Page-0,302,Found,Phase 3 - Recovery 3-7,text,true,,723,245,14,14,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768143985339,58,Get Login Page-1,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,250,14,14,http://localhost:8080/web/index.php/dashboard/index,58,0,0
+1768143985663,73,Add Candidate,200,OK,Phase 3 - Recovery 3-3,text,true,,338,530,14,14,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,1
+1768143985724,48,Get Login Page,200,OK,Phase 3 - Recovery 3-13,text,true,,3774,198,14,14,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143985709,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-10,text,true,,6631,261,14,14,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,0
+1768143985942,182,Login,200,OK,Phase 3 - Recovery 3-6,text,true,,8443,882,14,14,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768143985942,48,Login-0,302,Found,Phase 3 - Recovery 3-6,text,true,,698,353,14,14,http://localhost:8080/web/index.php/auth/validate,47,0,1
+1768143985990,66,Login-1,302,Found,Phase 3 - Recovery 3-6,text,true,,723,262,14,14,http://localhost:8080/web/index.php/auth/login,66,0,1
+1768143986056,68,Login-2,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,267,14,14,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143986253,80,Add Candidate,200,OK,Phase 3 - Recovery 3-9,text,true,,338,532,14,14,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768143986206,137,Get Login Page,200,OK,Phase 3 - Recovery 3-2,text,true,,7745,495,14,14,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143986206,58,Get Login Page-0,302,Found,Phase 3 - Recovery 3-2,text,true,,723,245,14,14,http://localhost:8080/web/index.php/auth/login,58,0,1
+1768143986264,79,Get Login Page-1,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,250,14,14,http://localhost:8080/web/index.php/dashboard/index,78,0,1
+1768143986284,388,Login,200,OK,Phase 3 - Recovery 3-12,text,true,,7831,730,14,14,http://localhost:8080/web/index.php/dashboard/index,304,0,1
+1768143986284,304,Login-0,302,Found,Phase 3 - Recovery 3-12,text,true,,809,463,14,14,http://localhost:8080/web/index.php/auth/validate,304,0,1
+1768143986588,84,Login-1,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,267,14,14,http://localhost:8080/web/index.php/dashboard/index,83,0,1
+1768143986611,73,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-5,text,true,,6631,261,14,14,http://localhost:8080/web/index.php/recruitment/viewCandidates,72,0,1
+1768143986830,115,Get Login Page,200,OK,Phase 3 - Recovery 3-8,text,true,,7745,495,15,15,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768143986830,52,Get Login Page-0,302,Found,Phase 3 - Recovery 3-8,text,true,,723,245,15,15,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143986882,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,250,15,15,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143986814,159,Login,200,OK,Phase 3 - Recovery 3-1,text,true,,8443,882,15,15,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768143986814,47,Login-0,302,Found,Phase 3 - Recovery 3-1,text,true,,698,353,15,15,http://localhost:8080/web/index.php/auth/validate,47,0,1
+1768143986862,51,Login-1,302,Found,Phase 3 - Recovery 3-1,text,true,,723,262,15,15,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768143986913,60,Login-2,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,267,15,15,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143987157,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-11,text,true,,6631,261,15,15,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768143987205,69,Add Candidate,200,OK,Phase 3 - Recovery 3-4,text,true,,337,525,15,15,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,69,0,0
+1768143987236,47,Get Login Page,200,OK,Phase 3 - Recovery 3-14,text,true,,3778,198,15,15,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143987407,180,Login,200,OK,Phase 3 - Recovery 3-7,text,true,,8443,882,15,15,http://localhost:8080/web/index.php/dashboard/index,57,0,2
+1768143987407,57,Login-0,302,Found,Phase 3 - Recovery 3-7,text,true,,698,353,15,15,http://localhost:8080/web/index.php/auth/validate,57,0,2
+1768143987464,56,Login-1,302,Found,Phase 3 - Recovery 3-7,text,true,,723,262,15,15,http://localhost:8080/web/index.php/auth/login,56,0,1
+1768143987520,67,Login-2,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,267,15,15,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143987780,68,Add Candidate,200,OK,Phase 3 - Recovery 3-10,text,true,,339,534,15,15,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,0
+1768143987749,121,Get Login Page,200,OK,Phase 3 - Recovery 3-3,text,true,,7745,495,15,15,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768143987749,50,Get Login Page-0,302,Found,Phase 3 - Recovery 3-3,text,true,,723,245,15,15,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768143987799,71,Get Login Page-1,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,250,15,15,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768143987780,388,Login,200,OK,Phase 3 - Recovery 3-13,text,true,,7831,725,15,15,http://localhost:8080/web/index.php/dashboard/index,312,0,0
+1768143987780,312,Login-0,302,Found,Phase 3 - Recovery 3-13,text,true,,809,458,15,15,http://localhost:8080/web/index.php/auth/validate,312,0,0
+1768143988092,76,Login-1,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,267,15,15,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768143988137,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-6,text,true,,6631,261,15,15,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,0
+1768143988340,149,Get Login Page,200,OK,Phase 3 - Recovery 3-9,text,true,,7745,495,16,16,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143988340,59,Get Login Page-0,302,Found,Phase 3 - Recovery 3-9,text,true,,723,245,16,16,http://localhost:8080/web/index.php/auth/login,59,0,1
+1768143988399,90,Get Login Page-1,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,250,16,16,http://localhost:8080/web/index.php/dashboard/index,89,0,1
+1768143988356,179,Login,200,OK,Phase 3 - Recovery 3-2,text,true,,8443,882,16,16,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143988356,54,Login-0,302,Found,Phase 3 - Recovery 3-2,text,true,,698,353,16,16,http://localhost:8080/web/index.php/auth/validate,54,0,1
+1768143988410,60,Login-1,302,Found,Phase 3 - Recovery 3-2,text,true,,723,262,16,16,http://localhost:8080/web/index.php/auth/login,59,0,1
+1768143988470,65,Login-2,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,267,16,16,http://localhost:8080/web/index.php/dashboard/index,64,0,0
+1768143988681,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-12,text,true,,6631,261,16,16,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768143988697,82,Add Candidate,200,OK,Phase 3 - Recovery 3-5,text,true,,334,527,16,16,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,0
+1768143988729,53,Get Login Page,200,OK,Phase 3 - Recovery 3-15,text,true,,3780,198,16,16,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143988975,76,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-1,text,true,,6631,261,16,16,http://localhost:8080/web/index.php/recruitment/viewCandidates,76,0,1
+1768143988960,167,Login,200,OK,Phase 3 - Recovery 3-8,text,true,,8443,882,16,16,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768143988960,52,Login-0,302,Found,Phase 3 - Recovery 3-8,text,true,,698,353,16,16,http://localhost:8080/web/index.php/auth/validate,52,0,1
+1768143989012,57,Login-1,302,Found,Phase 3 - Recovery 3-8,text,true,,723,262,16,16,http://localhost:8080/web/index.php/auth/login,57,0,0
+1768143989069,58,Login-2,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,267,16,16,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143989240,69,Add Candidate,200,OK,Phase 3 - Recovery 3-11,text,true,,337,530,16,16,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,0
+1768143989287,125,Get Login Page,200,OK,Phase 3 - Recovery 3-4,text,true,,7745,495,16,16,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143989287,63,Get Login Page-0,302,Found,Phase 3 - Recovery 3-4,text,true,,723,245,16,16,http://localhost:8080/web/index.php/auth/login,62,0,0
+1768143989350,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,250,16,16,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143989598,66,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-7,text,true,,6631,261,16,16,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,0
+1768143989287,388,Login,200,OK,Phase 3 - Recovery 3-14,text,true,,7831,729,16,16,http://localhost:8080/web/index.php/dashboard/index,317,0,0
+1768143989287,317,Login-0,302,Found,Phase 3 - Recovery 3-14,text,true,,809,462,16,16,http://localhost:8080/web/index.php/auth/validate,317,0,0
+1768143989604,71,Login-1,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,267,16,16,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768143989860,117,Get Login Page,200,OK,Phase 3 - Recovery 3-10,text,true,,7745,495,17,17,http://localhost:8080/web/index.php/dashboard/index,56,0,1
+1768143989860,57,Get Login Page-0,302,Found,Phase 3 - Recovery 3-10,text,true,,723,245,17,17,http://localhost:8080/web/index.php/auth/login,56,0,1
+1768143989917,60,Get Login Page-1,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,250,17,17,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143989875,159,Login,200,OK,Phase 3 - Recovery 3-3,text,true,,8443,882,17,17,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768143989875,49,Login-0,302,Found,Phase 3 - Recovery 3-3,text,true,,698,353,17,17,http://localhost:8080/web/index.php/auth/validate,49,0,1
+1768143989924,45,Login-1,302,Found,Phase 3 - Recovery 3-3,text,true,,723,262,17,17,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143989969,65,Login-2,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,267,17,17,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768143990184,75,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-13,text,true,,6631,261,17,17,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,0
+1768143990232,53,Get Login Page,200,OK,Phase 3 - Recovery 3-16,text,true,,3776,198,17,17,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143990215,72,Add Candidate,200,OK,Phase 3 - Recovery 3-6,text,true,,335,532,17,17,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,1
+1768143990543,66,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-2,text,true,,6631,261,17,17,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,1
+1768143990497,160,Login,200,OK,Phase 3 - Recovery 3-9,text,true,,8443,882,17,17,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143990497,48,Login-0,302,Found,Phase 3 - Recovery 3-9,text,true,,698,353,17,17,http://localhost:8080/web/index.php/auth/validate,48,0,0
+1768143990546,45,Login-1,302,Found,Phase 3 - Recovery 3-9,text,true,,723,262,17,17,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143990592,65,Login-2,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,267,17,17,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768143990760,90,Add Candidate,200,OK,Phase 3 - Recovery 3-12,text,true,,333,526,17,17,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,90,0,1
+1768143990791,133,Get Login Page,200,OK,Phase 3 - Recovery 3-5,text,true,,7745,495,17,17,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768143990791,65,Get Login Page-0,302,Found,Phase 3 - Recovery 3-5,text,true,,723,245,17,17,http://localhost:8080/web/index.php/auth/login,64,0,1
+1768143990856,68,Get Login Page-1,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,250,17,17,http://localhost:8080/web/index.php/dashboard/index,68,0,0
+1768143991053,71,Add Candidate,200,OK,Phase 3 - Recovery 3-1,text,true,,341,535,17,17,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,1
+1768143990790,387,Login,200,OK,Phase 3 - Recovery 3-15,text,true,,7831,731,17,17,http://localhost:8080/web/index.php/dashboard/index,316,0,1
+1768143990790,317,Login-0,302,Found,Phase 3 - Recovery 3-15,text,true,,809,464,17,17,http://localhost:8080/web/index.php/auth/validate,316,0,1
+1768143991107,70,Login-1,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,267,17,17,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768143991130,60,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-8,text,true,,6631,261,17,17,http://localhost:8080/web/index.php/recruitment/viewCandidates,59,0,1
+1768143991316,143,Get Login Page,200,OK,Phase 3 - Recovery 3-11,text,true,,7745,495,18,18,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768143991316,61,Get Login Page-0,302,Found,Phase 3 - Recovery 3-11,text,true,,723,245,18,18,http://localhost:8080/web/index.php/auth/login,61,0,0
+1768143991377,82,Get Login Page-1,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,250,18,18,http://localhost:8080/web/index.php/dashboard/index,82,0,1
+1768143991425,165,Login,200,OK,Phase 3 - Recovery 3-4,text,true,,8443,882,18,18,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768143991425,55,Login-0,302,Found,Phase 3 - Recovery 3-4,text,true,,698,353,18,18,http://localhost:8080/web/index.php/auth/validate,54,0,1
+1768143991480,48,Login-1,302,Found,Phase 3 - Recovery 3-4,text,true,,723,262,18,18,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143991529,61,Login-2,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,267,18,18,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143991674,83,Add Candidate,200,OK,Phase 3 - Recovery 3-7,text,true,,343,531,18,18,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,1
+1768143991690,76,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-14,text,true,,6631,261,18,18,http://localhost:8080/web/index.php/recruitment/viewCandidates,75,0,1
+1768143991737,57,Get Login Page,200,OK,Phase 3 - Recovery 3-17,text,true,,3766,198,18,18,http://localhost:8080/web/index.php/auth/login,57,0,1
+1768143992045,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-3,text,true,,6631,261,18,18,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,0
+1768143991983,168,Login,200,OK,Phase 3 - Recovery 3-10,text,true,,8443,882,18,18,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768143991983,53,Login-0,302,Found,Phase 3 - Recovery 3-10,text,true,,698,353,18,18,http://localhost:8080/web/index.php/auth/validate,52,0,1
+1768143992036,52,Login-1,302,Found,Phase 3 - Recovery 3-10,text,true,,723,262,18,18,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768143992088,63,Login-2,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,267,18,18,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143992263,104,Add Candidate,200,OK,Phase 3 - Recovery 3-13,text,true,,333,527,18,18,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,103,0,1
+1768143992297,152,Get Login Page,200,OK,Phase 3 - Recovery 3-6,text,true,,7745,495,18,18,http://localhost:8080/web/index.php/dashboard/index,54,0,0
+1768143992297,55,Get Login Page-0,302,Found,Phase 3 - Recovery 3-6,text,true,,723,245,18,18,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768143992352,97,Get Login Page-1,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,250,18,18,http://localhost:8080/web/index.php/dashboard/index,96,0,0
+1768143992617,79,Add Candidate,200,OK,Phase 3 - Recovery 3-2,text,true,,334,530,18,18,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,0
+1768143992293,417,Login,200,OK,Phase 3 - Recovery 3-16,text,true,,7831,727,18,18,http://localhost:8080/web/index.php/dashboard/index,326,0,1
+1768143992293,327,Login-0,302,Found,Phase 3 - Recovery 3-16,text,true,,809,460,18,18,http://localhost:8080/web/index.php/auth/validate,326,0,1
+1768143992620,90,Login-1,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,267,18,18,http://localhost:8080/web/index.php/dashboard/index,90,0,0
+1768143992664,83,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-9,text,true,,6631,261,19,19,http://localhost:8080/web/index.php/recruitment/viewCandidates,83,0,0
+1768143992864,111,Get Login Page,200,OK,Phase 3 - Recovery 3-12,text,true,,7745,495,19,19,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768143992864,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-12,text,true,,723,245,19,19,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768143992912,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,250,19,19,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143992939,149,Login,200,OK,Phase 3 - Recovery 3-5,text,true,,8443,882,19,19,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768143992939,43,Login-0,302,Found,Phase 3 - Recovery 3-5,text,true,,698,353,19,19,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768143992982,45,Login-1,302,Found,Phase 3 - Recovery 3-5,text,true,,723,262,19,19,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143993027,61,Login-2,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,267,19,19,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143993125,135,Get Login Page,200,OK,Phase 3 - Recovery 3-1,text,true,,7745,495,19,19,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768143993125,63,Get Login Page-0,302,Found,Phase 3 - Recovery 3-1,text,true,,723,245,19,19,http://localhost:8080/web/index.php/auth/login,63,0,1
+1768143993188,72,Get Login Page-1,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,250,19,19,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143993188,73,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-15,text,true,,6631,261,19,19,http://localhost:8080/web/index.php/recruitment/viewCandidates,72,0,1
+1768143993203,67,Add Candidate,200,OK,Phase 3 - Recovery 3-8,text,true,,339,537,19,19,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,1
+1768143993234,55,Get Login Page,200,OK,Phase 3 - Recovery 3-18,text,true,,3784,198,19,19,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768143993465,213,Login,200,OK,Phase 3 - Recovery 3-11,text,true,,8443,882,19,19,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143993465,48,Login-0,302,Found,Phase 3 - Recovery 3-11,text,true,,698,353,19,19,http://localhost:8080/web/index.php/auth/validate,48,0,0
+1768143993513,72,Login-1,302,Found,Phase 3 - Recovery 3-11,text,true,,723,262,19,19,http://localhost:8080/web/index.php/auth/login,71,0,1
+1768143993585,93,Login-2,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,267,19,19,http://localhost:8080/web/index.php/dashboard/index,93,0,1
+1768143993601,87,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-4,text,true,,6631,261,19,19,http://localhost:8080/web/index.php/recruitment/viewCandidates,86,0,1
+1768143993769,71,Add Candidate,200,OK,Phase 3 - Recovery 3-14,text,true,,342,537,19,19,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,1
+1768143993769,109,Get Login Page,200,OK,Phase 3 - Recovery 3-7,text,true,,7745,495,19,19,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768143993769,47,Get Login Page-0,302,Found,Phase 3 - Recovery 3-7,text,true,,723,245,19,19,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143993816,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,250,19,19,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143993800,363,Login,200,OK,Phase 3 - Recovery 3-17,text,true,,7831,717,19,19,http://localhost:8080/web/index.php/dashboard/index,290,0,0
+1768143993800,291,Login-0,302,Found,Phase 3 - Recovery 3-17,text,true,,809,450,19,19,http://localhost:8080/web/index.php/auth/validate,290,0,0
+1768143994091,72,Login-1,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,267,19,19,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768143994112,67,Add Candidate,200,OK,Phase 3 - Recovery 3-3,text,true,,346,539,19,19,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768143994157,63,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-10,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768143994376,112,Get Login Page,200,OK,Phase 3 - Recovery 3-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768143994376,50,Get Login Page-0,302,Found,Phase 3 - Recovery 3-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768143994426,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143994454,151,Login,200,OK,Phase 3 - Recovery 3-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,0
+1768143994454,45,Login-0,302,Found,Phase 3 - Recovery 3-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,0
+1768143994499,46,Login-1,302,Found,Phase 3 - Recovery 3-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143994545,60,Login-2,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768143994735,64,Get Login Page,200,OK,Phase 3 - Recovery 3-19,text,true,,3775,198,20,20,http://localhost:8080/web/index.php/auth/login,64,0,1
+1768143994719,87,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,86,0,0
+1768143994751,80,Add Candidate,200,OK,Phase 3 - Recovery 3-9,text,true,,345,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,80,0,0
+1768143994703,138,Get Login Page,200,OK,Phase 3 - Recovery 3-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143994703,60,Get Login Page-0,302,Found,Phase 3 - Recovery 3-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768143994763,78,Get Login Page-1,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,78,0,1
+1768143994984,153,Login,200,OK,Phase 3 - Recovery 3-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143994984,48,Login-0,302,Found,Phase 3 - Recovery 3-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,48,0,1
+1768143995033,44,Login-1,302,Found,Phase 3 - Recovery 3-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,44,0,0
+1768143995077,60,Login-2,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143995092,58,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,1
+1768143995262,78,Add Candidate,200,OK,Phase 3 - Recovery 3-15,text,true,,342,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,1
+1768143995278,124,Get Login Page,200,OK,Phase 3 - Recovery 3-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143995278,62,Get Login Page-0,302,Found,Phase 3 - Recovery 3-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,62,0,0
+1768143995340,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143995262,169,Login,200,OK,Phase 3 - Recovery 3-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768143995262,57,Login-0,302,Found,Phase 3 - Recovery 3-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,57,0,1
+1768143995319,53,Login-1,302,Found,Phase 3 - Recovery 3-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143995372,59,Login-2,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143995293,377,Login,200,OK,Phase 3 - Recovery 3-18,text,true,,7831,735,20,20,http://localhost:8080/web/index.php/dashboard/index,309,0,1
+1768143995293,309,Login-0,302,Found,Phase 3 - Recovery 3-18,text,true,,809,468,20,20,http://localhost:8080/web/index.php/auth/validate,309,0,1
+1768143995602,68,Login-1,200,OK,Phase 3 - Recovery 3-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768143995697,70,Add Candidate,200,OK,Phase 3 - Recovery 3-4,text,true,,340,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,1
+1768143995697,70,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,70,0,1
+1768143995852,133,Get Login Page,200,OK,Phase 3 - Recovery 3-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768143995852,53,Get Login Page-0,302,Found,Phase 3 - Recovery 3-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768143995905,80,Get Login Page-1,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,80,0,0
+1768143995885,177,Login,200,OK,Phase 3 - Recovery 3-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143995885,60,Login-0,302,Found,Phase 3 - Recovery 3-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,59,0,0
+1768143995945,56,Login-1,302,Found,Phase 3 - Recovery 3-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,56,0,1
+1768143996001,61,Login-2,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143996177,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,0
+1768143996223,65,Get Login Page,200,OK,Phase 3 - Recovery 3-20,text,true,,3761,198,20,20,http://localhost:8080/web/index.php/auth/login,65,0,1
+1768143996223,79,Add Candidate,200,OK,Phase 3 - Recovery 3-10,text,true,,336,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,1
+1768143996192,136,Get Login Page,200,OK,Phase 3 - Recovery 3-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768143996192,66,Get Login Page-0,302,Found,Phase 3 - Recovery 3-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,65,0,1
+1768143996258,70,Get Login Page-1,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768143996502,155,Login,200,OK,Phase 3 - Recovery 3-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768143996502,45,Login-0,302,Found,Phase 3 - Recovery 3-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768143996547,45,Login-1,302,Found,Phase 3 - Recovery 3-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768143996592,65,Login-2,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768143996610,62,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768143996811,82,Add Candidate,200,OK,Phase 3 - Recovery 3-16,text,true,,343,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,1
+1768143996842,117,Get Login Page,200,OK,Phase 3 - Recovery 3-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768143996842,58,Get Login Page-0,302,Found,Phase 3 - Recovery 3-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,58,0,1
+1768143996900,59,Get Login Page-1,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768143996842,164,Login,200,OK,Phase 3 - Recovery 3-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,1
+1768143996842,53,Login-0,302,Found,Phase 3 - Recovery 3-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,53,0,1
+1768143996895,49,Login-1,302,Found,Phase 3 - Recovery 3-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768143996944,62,Login-2,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143996811,390,Login,200,OK,Phase 3 - Recovery 3-19,text,true,,7831,726,20,20,http://localhost:8080/web/index.php/dashboard/index,309,0,1
+1768143996811,310,Login-0,302,Found,Phase 3 - Recovery 3-19,text,true,,809,459,20,20,http://localhost:8080/web/index.php/auth/validate,309,0,1
+1768143997121,80,Login-1,200,OK,Phase 3 - Recovery 3-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,80,0,1
+1768143997137,69,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,1
+1768143997153,75,Add Candidate,200,OK,Phase 3 - Recovery 3-5,text,true,,340,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,0
+1768143997355,126,Get Login Page,200,OK,Phase 3 - Recovery 3-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,1
+1768143997355,53,Get Login Page-0,302,Found,Phase 3 - Recovery 3-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768143997409,72,Get Login Page-1,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768143997433,68,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,1
+1768143997417,169,Login,200,OK,Phase 3 - Recovery 3-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768143997417,47,Login-0,302,Found,Phase 3 - Recovery 3-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,0
+1768143997464,54,Login-1,302,Found,Phase 3 - Recovery 3-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143997518,68,Login-2,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143997680,70,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,69,0,1
+1768143997774,82,Add Candidate,200,OK,Phase 3 - Recovery 3-11,text,true,,337,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,82,0,1
+1768143997774,131,Get Login Page,200,OK,Phase 3 - Recovery 3-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768143997774,61,Get Login Page-0,302,Found,Phase 3 - Recovery 3-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,61,0,1
+1768143997835,70,Get Login Page-1,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768143998071,72,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,71,0,1
+1768143997993,169,Login,200,OK,Phase 3 - Recovery 3-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768143997993,48,Login-0,302,Found,Phase 3 - Recovery 3-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,48,0,0
+1768143998041,54,Login-1,302,Found,Phase 3 - Recovery 3-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768143998095,67,Login-2,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768143998271,74,Add Candidate,200,OK,Phase 3 - Recovery 3-17,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,73,0,1
+1768143998303,130,Get Login Page,200,OK,Phase 3 - Recovery 3-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768143998303,60,Get Login Page-0,302,Found,Phase 3 - Recovery 3-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768143998364,69,Get Login Page-1,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,0
+1768143998334,160,Login,200,OK,Phase 3 - Recovery 3-3,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768143998334,55,Login-0,302,Found,Phase 3 - Recovery 3-3,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,55,0,1
+1768143998389,46,Login-1,302,Found,Phase 3 - Recovery 3-3,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768143998435,59,Login-2,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768143998303,385,Login,200,OK,Phase 3 - Recovery 3-20,text,true,,7831,712,20,20,http://localhost:8080/web/index.php/dashboard/index,309,0,1
+1768143998303,309,Login-0,302,Found,Phase 3 - Recovery 3-20,text,true,,809,445,20,20,http://localhost:8080/web/index.php/auth/validate,309,0,1
+1768143998612,76,Login-1,200,OK,Phase 3 - Recovery 3-20,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,76,0,1
+1768143998660,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-13,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,0
+1768143998675,66,Add Candidate,200,OK,Phase 3 - Recovery 3-6,text,true,,339,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768143998909,113,Get Login Page,200,OK,Phase 3 - Recovery 3-16,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768143998909,49,Get Login Page-0,302,Found,Phase 3 - Recovery 3-16,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768143998959,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768143999017,75,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-2,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,1
+1768143998971,164,Login,200,OK,Phase 3 - Recovery 3-9,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,1
+1768143998971,41,Login-0,302,Found,Phase 3 - Recovery 3-9,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,1
+1768143999012,60,Login-1,302,Found,Phase 3 - Recovery 3-9,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,60,0,0
+1768143999072,63,Login-2,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143999202,80,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-19,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,80,0,1
+1768143999218,72,Add Candidate,200,OK,Phase 3 - Recovery 3-12,text,true,,335,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,1
+1768143999233,126,Get Login Page,200,OK,Phase 3 - Recovery 3-5,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768143999233,62,Get Login Page-0,302,Found,Phase 3 - Recovery 3-5,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,62,0,1
+1768143999296,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768143999516,73,Add Candidate,200,OK,Phase 3 - Recovery 3-1,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,0
+1768143999485,172,Login,200,OK,Phase 3 - Recovery 3-15,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768143999485,48,Login-0,302,Found,Phase 3 - Recovery 3-15,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,48,0,1
+1768143999533,55,Login-1,302,Found,Phase 3 - Recovery 3-15,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768143999588,69,Login-2,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768143999593,65,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-8,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,0
+1768143999764,67,Add Candidate,200,OK,Phase 3 - Recovery 3-18,text,true,,333,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,1
+1768143999859,110,Get Login Page,200,OK,Phase 3 - Recovery 3-11,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768143999859,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-11,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768143999907,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768143999907,151,Login,200,OK,Phase 3 - Recovery 3-4,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,0
+1768143999907,41,Login-0,302,Found,Phase 3 - Recovery 3-4,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,0
+1768143999948,50,Login-1,302,Found,Phase 3 - Recovery 3-4,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768143999998,60,Login-2,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144000158,74,Add Candidate,200,OK,Phase 3 - Recovery 3-7,text,true,,345,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,0
+1768144000173,61,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-14,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,60,0,1
+1768144000347,112,Get Login Page,200,OK,Phase 3 - Recovery 3-17,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768144000347,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-17,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768144000398,61,Get Login Page-1,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768144000501,63,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-3,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768144000439,153,Login,200,OK,Phase 3 - Recovery 3-10,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768144000439,43,Login-0,302,Found,Phase 3 - Recovery 3-10,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768144000482,48,Login-1,302,Found,Phase 3 - Recovery 3-10,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144000530,62,Login-2,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768144000702,73,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-20,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768144000733,80,Add Candidate,200,OK,Phase 3 - Recovery 3-13,text,true,,341,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768144000748,120,Get Login Page,200,OK,Phase 3 - Recovery 3-6,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144000748,60,Get Login Page-0,302,Found,Phase 3 - Recovery 3-6,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768144000808,60,Get Login Page-1,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768144001092,81,Add Candidate,200,OK,Phase 3 - Recovery 3-2,text,true,,333,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,80,0,0
+1768144001029,164,Login,200,OK,Phase 3 - Recovery 3-16,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768144001029,43,Login-0,302,Found,Phase 3 - Recovery 3-16,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768144001072,49,Login-1,302,Found,Phase 3 - Recovery 3-16,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768144001122,71,Login-2,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,0
+1768144001135,68,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-9,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,1
+1768144001283,73,Add Candidate,200,OK,Phase 3 - Recovery 3-19,text,true,,338,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,73,0,1
+1768144001291,116,Get Login Page,200,OK,Phase 3 - Recovery 3-12,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768144001291,55,Get Login Page-0,302,Found,Phase 3 - Recovery 3-12,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,54,0,1
+1768144001346,61,Get Login Page-1,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144001360,145,Login,200,OK,Phase 3 - Recovery 3-5,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,40,0,0
+1768144001360,40,Login-0,302,Found,Phase 3 - Recovery 3-5,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,40,0,0
+1768144001400,45,Login-1,302,Found,Phase 3 - Recovery 3-5,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768144001446,59,Login-2,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768144001590,118,Get Login Page,200,OK,Phase 3 - Recovery 3-1,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768144001590,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-1,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144001639,69,Get Login Page-1,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,0
+1768144001659,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-15,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,0
+1768144001659,73,Add Candidate,200,OK,Phase 3 - Recovery 3-8,text,true,,341,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,0
+1768144001834,109,Get Login Page,200,OK,Phase 3 - Recovery 3-18,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,0
+1768144001834,45,Get Login Page-0,302,Found,Phase 3 - Recovery 3-18,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768144001879,64,Get Login Page-1,200,OK,Phase 3 - Recovery 3-18,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144002059,58,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-4,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,57,0,1
+1768144001970,149,Login,200,OK,Phase 3 - Recovery 3-11,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,43,0,1
+1768144001970,43,Login-0,302,Found,Phase 3 - Recovery 3-11,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,43,0,1
+1768144002013,47,Login-1,302,Found,Phase 3 - Recovery 3-11,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768144002060,59,Login-2,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768144002234,88,Add Candidate,200,OK,Phase 3 - Recovery 3-14,text,true,,339,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,87,0,1
+1768144002233,128,Get Login Page,200,OK,Phase 3 - Recovery 3-7,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144002233,64,Get Login Page-0,302,Found,Phase 3 - Recovery 3-7,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,63,0,1
+1768144002297,64,Get Login Page-1,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768144002460,167,Login,200,OK,Phase 3 - Recovery 3-17,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,0
+1768144002460,46,Login-0,302,Found,Phase 3 - Recovery 3-17,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,46,0,0
+1768144002506,47,Login-1,302,Found,Phase 3 - Recovery 3-17,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768144002553,74,Login-2,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,0
+1768144002565,82,Add Candidate,200,OK,Phase 3 - Recovery 3-3,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,81,0,0
+1768144002594,72,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-10,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,72,0,1
+1768144002775,79,Add Candidate,200,OK,Phase 3 - Recovery 3-20,text,true,,337,531,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768144002821,123,Get Login Page,200,OK,Phase 3 - Recovery 3-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768144002821,60,Get Login Page-0,302,Found,Phase 3 - Recovery 3-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,60,0,0
+1768144002881,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144002870,154,Login,200,OK,Phase 3 - Recovery 3-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768144002870,47,Login-0,302,Found,Phase 3 - Recovery 3-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,0
+1768144002918,48,Login-1,302,Found,Phase 3 - Recovery 3-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768144002966,58,Login-2,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768144003195,77,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,77,0,1
+1768144003204,76,Add Candidate,200,OK,Phase 3 - Recovery 3-9,text,true,,335,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,0
+1768144003175,131,Get Login Page,200,OK,Phase 3 - Recovery 3-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768144003175,56,Get Login Page-0,302,Found,Phase 3 - Recovery 3-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,56,0,0
+1768144003231,75,Get Login Page-1,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768144003357,151,Get Login Page,200,OK,Phase 3 - Recovery 3-19,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768144003357,70,Get Login Page-0,302,Found,Phase 3 - Recovery 3-19,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,70,0,1
+1768144003428,80,Get Login Page-1,200,OK,Phase 3 - Recovery 3-19,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,79,0,0
+1768144003505,81,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,80,0,1
+1768144003407,209,Login,200,OK,Phase 3 - Recovery 3-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,1
+1768144003407,70,Login-0,302,Found,Phase 3 - Recovery 3-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,69,0,1
+1768144003477,52,Login-1,302,Found,Phase 3 - Recovery 3-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768144003530,86,Login-2,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,84,0,1
+1768144003729,66,Add Candidate,200,OK,Phase 3 - Recovery 3-15,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,0
+1768144003732,103,Get Login Page,200,OK,Phase 3 - Recovery 3-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768144003732,43,Get Login Page-0,302,Found,Phase 3 - Recovery 3-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,42,0,0
+1768144003775,60,Get Login Page-1,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768144003709,148,Login,200,OK,Phase 3 - Recovery 3-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,40,0,1
+1768144003709,40,Login-0,302,Found,Phase 3 - Recovery 3-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,40,0,1
+1768144003749,50,Login-1,302,Found,Phase 3 - Recovery 3-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768144003799,58,Login-2,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,0
+1768144003943,156,Login,200,OK,Phase 3 - Recovery 3-18,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768144003943,47,Login-0,302,Found,Phase 3 - Recovery 3-18,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,46,0,1
+1768144003990,49,Login-1,302,Found,Phase 3 - Recovery 3-18,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768144004039,60,Login-2,200,OK,Phase 3 - Recovery 3-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768144004119,58,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,0
+1768144004117,65,Add Candidate,200,OK,Phase 3 - Recovery 3-4,text,true,,337,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,65,0,0
+1768144004325,108,Get Login Page,200,OK,Phase 3 - Recovery 3-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768144004325,46,Get Login Page-0,302,Found,Phase 3 - Recovery 3-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768144004371,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768144004362,149,Login,200,OK,Phase 3 - Recovery 3-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,40,0,0
+1768144004362,40,Login-0,302,Found,Phase 3 - Recovery 3-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,40,0,0
+1768144004402,48,Login-1,302,Found,Phase 3 - Recovery 3-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768144004450,61,Login-2,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768144004630,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,0
+1768144004667,80,Add Candidate,200,OK,Phase 3 - Recovery 3-10,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768144004649,133,Get Login Page,200,OK,Phase 3 - Recovery 3-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768144004649,67,Get Login Page-0,302,Found,Phase 3 - Recovery 3-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,67,0,0
+1768144004716,66,Get Login Page-1,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768144004855,114,Get Login Page,200,OK,Phase 3 - Recovery 3-20,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768144004855,50,Get Login Page-0,302,Found,Phase 3 - Recovery 3-20,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144004905,64,Get Login Page-1,200,OK,Phase 3 - Recovery 3-20,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144005025,76,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,76,0,0
+1768144004945,173,Login,200,OK,Phase 3 - Recovery 3-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768144004945,48,Login-0,302,Found,Phase 3 - Recovery 3-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,0
+1768144004993,55,Login-1,302,Found,Phase 3 - Recovery 3-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768144005048,70,Login-2,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768144005273,87,Add Candidate,200,OK,Phase 3 - Recovery 3-16,text,true,,334,528,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,87,0,1
+1768144005282,136,Get Login Page,200,OK,Phase 3 - Recovery 3-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768144005282,66,Get Login Page-0,302,Found,Phase 3 - Recovery 3-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,66,0,0
+1768144005348,70,Get Login Page-1,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768144005331,164,Login,200,OK,Phase 3 - Recovery 3-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768144005331,57,Login-0,302,Found,Phase 3 - Recovery 3-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,56,0,0
+1768144005388,47,Login-1,302,Found,Phase 3 - Recovery 3-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768144005435,60,Login-2,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144005586,74,Add Candidate,200,OK,Phase 3 - Recovery 3-5,text,true,,332,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,1
+1768144005509,160,Login,200,OK,Phase 3 - Recovery 3-19,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768144005509,42,Login-0,302,Found,Phase 3 - Recovery 3-19,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768144005551,46,Login-1,302,Found,Phase 3 - Recovery 3-19,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,0
+1768144005597,72,Login-2,200,OK,Phase 3 - Recovery 3-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768144005616,71,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,70,0,1
+1768144005796,124,Get Login Page,200,OK,Phase 3 - Recovery 3-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768144005796,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144005847,73,Get Login Page-1,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768144005857,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,1
+1768144005837,183,Login,200,OK,Phase 3 - Recovery 3-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768144005837,48,Login-0,302,Found,Phase 3 - Recovery 3-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,1
+1768144005885,69,Login-1,302,Found,Phase 3 - Recovery 3-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,69,0,0
+1768144005954,66,Login-2,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768144006100,61,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768144006178,62,Add Candidate,200,OK,Phase 3 - Recovery 3-11,text,true,,334,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,62,0,0
+1768144006183,109,Get Login Page,200,OK,Phase 3 - Recovery 3-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768144006183,46,Get Login Page-0,302,Found,Phase 3 - Recovery 3-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768144006229,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768144006511,70,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,70,0,1
+1768144006435,157,Login,200,OK,Phase 3 - Recovery 3-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,0
+1768144006435,41,Login-0,302,Found,Phase 3 - Recovery 3-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,0
+1768144006476,48,Login-1,302,Found,Phase 3 - Recovery 3-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144006524,68,Login-2,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768144006705,62,Add Candidate,200,OK,Phase 3 - Recovery 3-17,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,62,0,1
+1768144006747,124,Get Login Page,200,OK,Phase 3 - Recovery 3-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768144006747,62,Get Login Page-0,302,Found,Phase 3 - Recovery 3-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,62,0,1
+1768144006809,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768144006783,164,Login,200,OK,Phase 3 - Recovery 3-3,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,1
+1768144006783,54,Login-0,302,Found,Phase 3 - Recovery 3-3,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,54,0,1
+1768144006837,48,Login-1,302,Found,Phase 3 - Recovery 3-3,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144006885,62,Login-2,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768144006969,156,Login,200,OK,Phase 3 - Recovery 3-20,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768144006969,44,Login-0,302,Found,Phase 3 - Recovery 3-20,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768144007013,51,Login-1,302,Found,Phase 3 - Recovery 3-20,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144007064,61,Login-2,200,OK,Phase 3 - Recovery 3-20,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768144007101,63,Add Candidate,200,OK,Phase 3 - Recovery 3-6,text,true,,333,526,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,62,0,1
+1768144007119,63,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-13,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,0
+1768144007361,112,Get Login Page,200,OK,Phase 3 - Recovery 3-16,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768144007361,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-16,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768144007409,64,Get Login Page-1,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768144007496,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-2,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,1
+1768144007419,158,Login,200,OK,Phase 3 - Recovery 3-9,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768144007419,42,Login-0,302,Found,Phase 3 - Recovery 3-9,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768144007461,57,Login-1,302,Found,Phase 3 - Recovery 3-9,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,57,0,1
+1768144007518,59,Login-2,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768144007670,75,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-19,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,75,0,0
+1768144007688,80,Add Candidate,200,OK,Phase 3 - Recovery 3-12,text,true,,336,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,80,0,1
+1768144007661,128,Get Login Page,200,OK,Phase 3 - Recovery 3-5,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768144007661,59,Get Login Page-0,302,Found,Phase 3 - Recovery 3-5,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,59,0,1
+1768144007720,69,Get Login Page-1,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,1
+1768144007931,76,Add Candidate,200,OK,Phase 3 - Recovery 3-1,text,true,,334,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,75,0,1
+1768144008021,65,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-8,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,65,0,0
+1768144007920,170,Login,200,OK,Phase 3 - Recovery 3-15,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,1
+1768144007920,56,Login-0,302,Found,Phase 3 - Recovery 3-15,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,56,0,1
+1768144007976,49,Login-1,302,Found,Phase 3 - Recovery 3-15,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144008025,65,Login-2,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,0
+1768144008162,67,Add Candidate,200,OK,Phase 3 - Recovery 3-18,text,true,,340,535,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768144008241,113,Get Login Page,200,OK,Phase 3 - Recovery 3-11,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768144008241,47,Get Login Page-0,302,Found,Phase 3 - Recovery 3-11,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768144008288,66,Get Login Page-1,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768144008293,145,Login,200,OK,Phase 3 - Recovery 3-4,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,1
+1768144008293,43,Login-0,302,Found,Phase 3 - Recovery 3-4,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,1
+1768144008336,44,Login-1,302,Found,Phase 3 - Recovery 3-4,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,44,0,0
+1768144008380,58,Login-2,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768144008582,70,Add Candidate,200,OK,Phase 3 - Recovery 3-7,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,70,0,0
+1768144008592,65,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-14,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,1
+1768144008768,116,Get Login Page,200,OK,Phase 3 - Recovery 3-17,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768144008768,52,Get Login Page-0,302,Found,Phase 3 - Recovery 3-17,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768144008820,64,Get Login Page-1,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144008948,75,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-3,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,75,0,1
+1768144008872,171,Login,200,OK,Phase 3 - Recovery 3-10,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,2
+1768144008872,49,Login-0,302,Found,Phase 3 - Recovery 3-10,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,2
+1768144008921,58,Login-1,302,Found,Phase 3 - Recovery 3-10,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,57,0,1
+1768144008979,64,Login-2,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,0
+1768144009126,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-20,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,1
+1768144009182,68,Add Candidate,200,OK,Phase 3 - Recovery 3-13,text,true,,345,540,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,0
+1768144009165,120,Get Login Page,200,OK,Phase 3 - Recovery 3-6,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,0
+1768144009165,54,Get Login Page-0,302,Found,Phase 3 - Recovery 3-6,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,53,0,0
+1768144009219,66,Get Login Page-1,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768144009563,72,Add Candidate,200,OK,Phase 3 - Recovery 3-2,text,true,,340,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,1
+1768144009473,172,Login,200,OK,Phase 3 - Recovery 3-16,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,53,0,1
+1768144009473,53,Login-0,302,Found,Phase 3 - Recovery 3-16,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,53,0,1
+1768144009526,45,Login-1,302,Found,Phase 3 - Recovery 3-16,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768144009571,74,Login-2,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768144009577,73,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-9,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768144009746,67,Add Candidate,200,OK,Phase 3 - Recovery 3-19,text,true,,338,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,67,0,1
+1768144009769,125,Get Login Page,200,OK,Phase 3 - Recovery 3-12,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,0
+1768144009769,57,Get Login Page-0,302,Found,Phase 3 - Recovery 3-12,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,57,0,0
+1768144009827,67,Get Login Page-1,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768144009790,168,Login,200,OK,Phase 3 - Recovery 3-5,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768144009790,62,Login-0,302,Found,Phase 3 - Recovery 3-5,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,62,0,1
+1768144009852,48,Login-1,302,Found,Phase 3 - Recovery 3-5,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144009900,58,Login-2,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768144010010,124,Get Login Page,200,OK,Phase 3 - Recovery 3-1,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768144010010,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-1,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768144010061,73,Get Login Page-1,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768144010091,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-15,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768144010086,74,Add Candidate,200,OK,Phase 3 - Recovery 3-8,text,true,,338,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,73,0,1
+1768144010231,113,Get Login Page,200,OK,Phase 3 - Recovery 3-18,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768144010231,47,Get Login Page-0,302,Found,Phase 3 - Recovery 3-18,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768144010278,66,Get Login Page-1,200,OK,Phase 3 - Recovery 3-18,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768144010439,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-4,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,0
+1768144010354,149,Login,200,OK,Phase 3 - Recovery 3-11,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,1
+1768144010354,42,Login-0,302,Found,Phase 3 - Recovery 3-11,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,1
+1768144010396,47,Login-1,302,Found,Phase 3 - Recovery 3-11,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,0
+1768144010443,60,Login-2,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768144010657,68,Add Candidate,200,OK,Phase 3 - Recovery 3-14,text,true,,337,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,1
+1768144010653,118,Get Login Page,200,OK,Phase 3 - Recovery 3-7,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768144010653,60,Get Login Page-0,302,Found,Phase 3 - Recovery 3-7,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,59,0,1
+1768144010713,58,Get Login Page-1,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,0
+1768144010884,165,Login,200,OK,Phase 3 - Recovery 3-17,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768144010884,46,Login-0,302,Found,Phase 3 - Recovery 3-17,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,46,0,1
+1768144010930,48,Login-1,302,Found,Phase 3 - Recovery 3-17,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768144010978,71,Login-2,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768144011023,80,Add Candidate,200,OK,Phase 3 - Recovery 3-3,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768144011043,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-10,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,64,0,1
+1768144011193,73,Add Candidate,200,OK,Phase 3 - Recovery 3-20,text,true,,334,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,1
+1768144011252,134,Get Login Page,200,OK,Phase 3 - Recovery 3-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768144011252,66,Get Login Page-0,302,Found,Phase 3 - Recovery 3-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,65,0,1
+1768144011318,68,Get Login Page-1,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768144011286,176,Login,200,OK,Phase 3 - Recovery 3-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768144011286,62,Login-0,302,Found,Phase 3 - Recovery 3-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,61,0,1
+1768144011348,49,Login-1,302,Found,Phase 3 - Recovery 3-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768144011397,65,Login-2,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768144011645,75,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,75,0,1
+1768144011652,79,Add Candidate,200,OK,Phase 3 - Recovery 3-9,text,true,,337,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,1
+1768144011635,141,Get Login Page,200,OK,Phase 3 - Recovery 3-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768144011635,65,Get Login Page-0,302,Found,Phase 3 - Recovery 3-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,64,0,1
+1768144011700,76,Get Login Page-1,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,76,0,0
+1768144011838,128,Get Login Page,200,OK,Phase 3 - Recovery 3-19,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768144011838,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-19,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768144011886,80,Get Login Page-1,200,OK,Phase 3 - Recovery 3-19,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,79,0,1
+1768144011958,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,66,0,1
+1768144011895,178,Login,200,OK,Phase 3 - Recovery 3-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,1
+1768144011895,56,Login-0,302,Found,Phase 3 - Recovery 3-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,56,0,1
+1768144011951,51,Login-1,302,Found,Phase 3 - Recovery 3-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768144012002,71,Login-2,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,70,0,1
+1768144012156,76,Add Candidate,200,OK,Phase 3 - Recovery 3-15,text,true,,335,532,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,1
+1768144012161,133,Get Login Page,200,OK,Phase 3 - Recovery 3-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144012161,61,Get Login Page-0,302,Found,Phase 3 - Recovery 3-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768144012222,72,Get Login Page-1,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768144012135,177,Login,200,OK,Phase 3 - Recovery 3-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,1
+1768144012135,47,Login-0,302,Found,Phase 3 - Recovery 3-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,46,0,1
+1768144012182,63,Login-1,302,Found,Phase 3 - Recovery 3-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,62,0,1
+1768144012245,67,Login-2,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768144012344,172,Login,200,OK,Phase 3 - Recovery 3-18,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768144012344,51,Login-0,302,Found,Phase 3 - Recovery 3-18,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,51,0,1
+1768144012395,56,Login-1,302,Found,Phase 3 - Recovery 3-18,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768144012451,65,Login-2,200,OK,Phase 3 - Recovery 3-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,0
+1768144012512,72,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,72,0,0
+1768144012512,84,Add Candidate,200,OK,Phase 3 - Recovery 3-4,text,true,,333,526,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,84,0,0
+1768144012726,130,Get Login Page,200,OK,Phase 3 - Recovery 3-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768144012726,55,Get Login Page-0,302,Found,Phase 3 - Recovery 3-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768144012781,75,Get Login Page-1,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768144012772,185,Login,200,OK,Phase 3 - Recovery 3-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768144012772,59,Login-0,302,Found,Phase 3 - Recovery 3-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,59,0,1
+1768144012831,51,Login-1,302,Found,Phase 3 - Recovery 3-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144012882,75,Login-2,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,0
+1768144013051,70,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,70,0,1
+1768144013108,79,Add Candidate,200,OK,Phase 3 - Recovery 3-10,text,true,,341,535,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,79,0,1
+1768144013104,117,Get Login Page,200,OK,Phase 3 - Recovery 3-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768144013104,56,Get Login Page-0,302,Found,Phase 3 - Recovery 3-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768144013160,61,Get Login Page-1,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768144013267,135,Get Login Page,200,OK,Phase 3 - Recovery 3-20,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768144013267,52,Get Login Page-0,302,Found,Phase 3 - Recovery 3-20,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768144013319,83,Get Login Page-1,200,OK,Phase 3 - Recovery 3-20,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,83,0,1
+1768144013462,90,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,89,0,1
+1768144013387,250,Login,200,OK,Phase 3 - Recovery 3-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,91,0,0
+1768144013387,91,Login-0,302,Found,Phase 3 - Recovery 3-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,91,0,0
+1768144013478,59,Login-1,302,Found,Phase 3 - Recovery 3-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,59,0,1
+1768144013537,100,Login-2,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,99,0,1
+1768144013721,68,Add Candidate,200,OK,Phase 3 - Recovery 3-16,text,true,,343,531,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,1
+1768144013731,113,Get Login Page,200,OK,Phase 3 - Recovery 3-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768144013731,45,Get Login Page-0,302,Found,Phase 3 - Recovery 3-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,44,0,1
+1768144013776,68,Get Login Page-1,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768144013777,172,Login,200,OK,Phase 3 - Recovery 3-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768144013777,47,Login-0,302,Found,Phase 3 - Recovery 3-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,0
+1768144013824,53,Login-1,302,Found,Phase 3 - Recovery 3-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,53,0,1
+1768144013877,72,Login-2,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768144014025,81,Add Candidate,200,OK,Phase 3 - Recovery 3-5,text,true,,333,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,80,0,1
+1768144013967,168,Login,200,OK,Phase 3 - Recovery 3-19,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,0
+1768144013967,42,Login-0,302,Found,Phase 3 - Recovery 3-19,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,0
+1768144014009,51,Login-1,302,Found,Phase 3 - Recovery 3-19,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768144014060,75,Login-2,200,OK,Phase 3 - Recovery 3-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768144014073,76,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,76,0,1
+1768144014234,126,Get Login Page,200,OK,Phase 3 - Recovery 3-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768144014234,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768144014282,78,Get Login Page-1,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,78,0,0
+1768144014312,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,1
+1768144014296,168,Login,200,OK,Phase 3 - Recovery 3-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,0
+1768144014296,56,Login-0,302,Found,Phase 3 - Recovery 3-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,55,0,0
+1768144014352,46,Login-1,302,Found,Phase 3 - Recovery 3-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768144014398,66,Login-2,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768144014519,58,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,0
+1768144014585,71,Add Candidate,200,OK,Phase 3 - Recovery 3-11,text,true,,334,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,71,0,1
+1768144014597,116,Get Login Page,200,OK,Phase 3 - Recovery 3-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768144014597,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144014648,65,Get Login Page-1,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768144014959,57,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,57,0,0
+1768144014857,163,Login,200,OK,Phase 3 - Recovery 3-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768144014857,43,Login-0,302,Found,Phase 3 - Recovery 3-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768144014900,58,Login-1,302,Found,Phase 3 - Recovery 3-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,57,0,0
+1768144014958,62,Login-2,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768144015122,75,Add Candidate,200,OK,Phase 3 - Recovery 3-17,text,true,,339,537,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,1
+1768144015188,127,Get Login Page,200,OK,Phase 3 - Recovery 3-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,1
+1768144015188,49,Get Login Page-0,302,Found,Phase 3 - Recovery 3-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768144015237,78,Get Login Page-1,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,78,0,1
+1768144015222,159,Login,200,OK,Phase 3 - Recovery 3-3,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768144015222,49,Login-0,302,Found,Phase 3 - Recovery 3-3,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,49,0,0
+1768144015271,52,Login-1,302,Found,Phase 3 - Recovery 3-3,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768144015323,58,Login-2,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768144015403,161,Login,200,OK,Phase 3 - Recovery 3-20,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,0
+1768144015403,50,Login-0,302,Found,Phase 3 - Recovery 3-20,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,50,0,0
+1768144015453,48,Login-1,302,Found,Phase 3 - Recovery 3-20,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144015501,63,Login-2,200,OK,Phase 3 - Recovery 3-20,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144015552,68,Add Candidate,200,OK,Phase 3 - Recovery 3-6,text,true,,342,537,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,68,0,1
+1768144015639,58,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-13,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,57,0,1
+1768144015790,116,Get Login Page,200,OK,Phase 3 - Recovery 3-16,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768144015790,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-16,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,1
+1768144015841,65,Get Login Page-1,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768144015949,62,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-2,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768144015845,167,Login,200,OK,Phase 3 - Recovery 3-9,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,40,0,0
+1768144015845,40,Login-0,302,Found,Phase 3 - Recovery 3-9,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,40,0,0
+1768144015885,61,Login-1,302,Found,Phase 3 - Recovery 3-9,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,60,0,1
+1768144015946,66,Login-2,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,0
+1768144016136,62,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-19,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768144016106,105,Get Login Page,200,OK,Phase 3 - Recovery 3-5,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768144016106,45,Get Login Page-0,302,Found,Phase 3 - Recovery 3-5,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,44,0,1
+1768144016151,60,Get Login Page-1,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,0
+1768144016150,62,Add Candidate,200,OK,Phase 3 - Recovery 3-12,text,true,,346,539,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,61,0,1
+1768144016387,66,Add Candidate,200,OK,Phase 3 - Recovery 3-1,text,true,,345,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768144016361,153,Login,200,OK,Phase 3 - Recovery 3-15,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,40,0,0
+1768144016361,40,Login-0,302,Found,Phase 3 - Recovery 3-15,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,40,0,0
+1768144016401,49,Login-1,302,Found,Phase 3 - Recovery 3-15,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768144016450,64,Login-2,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,1
+1768144016465,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-8,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768144016578,64,Add Candidate,200,OK,Phase 3 - Recovery 3-18,text,true,,342,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,63,0,0
+1768144016657,116,Get Login Page,200,OK,Phase 3 - Recovery 3-11,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768144016657,53,Get Login Page-0,302,Found,Phase 3 - Recovery 3-11,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768144016710,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,0
+1768144016714,159,Login,200,OK,Phase 3 - Recovery 3-4,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,0
+1768144016714,44,Login-0,302,Found,Phase 3 - Recovery 3-4,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,0
+1768144016758,51,Login-1,302,Found,Phase 3 - Recovery 3-4,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144016809,64,Login-2,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,0
+1768144017023,64,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-14,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768144017023,77,Add Candidate,200,OK,Phase 3 - Recovery 3-7,text,true,,340,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,1
+1768144017198,118,Get Login Page,200,OK,Phase 3 - Recovery 3-17,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768144017198,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-17,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144017249,67,Get Login Page-1,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,1
+1768144017381,62,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-3,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,1
+1768144017316,148,Login,200,OK,Phase 3 - Recovery 3-10,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768144017316,42,Login-0,302,Found,Phase 3 - Recovery 3-10,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768144017358,45,Login-1,302,Found,Phase 3 - Recovery 3-10,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768144017403,61,Login-2,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768144017565,62,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-20,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,62,0,0
+1768144017622,117,Get Login Page,200,OK,Phase 3 - Recovery 3-6,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,49,0,0
+1768144017622,49,Get Login Page-0,302,Found,Phase 3 - Recovery 3-6,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768144017671,68,Get Login Page-1,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768144017697,64,Add Candidate,200,OK,Phase 3 - Recovery 3-13,text,true,,336,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,1
+1768144017907,163,Login,200,OK,Phase 3 - Recovery 3-16,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,41,0,0
+1768144017907,41,Login-0,302,Found,Phase 3 - Recovery 3-16,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,41,0,0
+1768144017948,45,Login-1,302,Found,Phase 3 - Recovery 3-16,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768144017993,77,Login-2,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,77,0,1
+1768144018012,78,Add Candidate,200,OK,Phase 3 - Recovery 3-2,text,true,,343,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,0
+1768144018020,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-9,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,74,0,1
+1768144018199,76,Add Candidate,200,OK,Phase 3 - Recovery 3-19,text,true,,340,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,0
+1768144018212,121,Get Login Page,200,OK,Phase 3 - Recovery 3-12,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768144018212,58,Get Login Page-0,302,Found,Phase 3 - Recovery 3-12,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,58,0,1
+1768144018270,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144018212,164,Login,200,OK,Phase 3 - Recovery 3-5,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,1
+1768144018212,52,Login-0,302,Found,Phase 3 - Recovery 3-5,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,52,0,1
+1768144018264,53,Login-1,302,Found,Phase 3 - Recovery 3-5,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768144018317,59,Login-2,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768144018455,116,Get Login Page,200,OK,Phase 3 - Recovery 3-1,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768144018455,52,Get Login Page-0,302,Found,Phase 3 - Recovery 3-1,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768144018507,64,Get Login Page-1,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,64,0,0
+1768144018515,62,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-15,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,1
+1768144018538,63,Add Candidate,200,OK,Phase 3 - Recovery 3-8,text,true,,337,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,62,0,1
+1768144018643,106,Get Login Page,200,OK,Phase 3 - Recovery 3-18,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768144018643,45,Get Login Page-0,302,Found,Phase 3 - Recovery 3-18,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,45,0,1
+1768144018688,61,Get Login Page-1,200,OK,Phase 3 - Recovery 3-18,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768144018773,163,Login,200,OK,Phase 3 - Recovery 3-11,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,44,0,1
+1768144018773,44,Login-0,302,Found,Phase 3 - Recovery 3-11,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,44,0,1
+1768144018817,46,Login-1,302,Found,Phase 3 - Recovery 3-11,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768144018863,73,Login-2,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768144018874,74,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-4,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,73,0,1
+1768144019088,79,Add Candidate,200,OK,Phase 3 - Recovery 3-14,text,true,,339,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,78,0,0
+1768144019100,128,Get Login Page,200,OK,Phase 3 - Recovery 3-7,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144019100,63,Get Login Page-0,302,Found,Phase 3 - Recovery 3-7,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,63,0,1
+1768144019163,65,Get Login Page-1,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768144019316,160,Login,200,OK,Phase 3 - Recovery 3-17,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,1
+1768144019316,48,Login-0,302,Found,Phase 3 - Recovery 3-17,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,1
+1768144019364,49,Login-1,302,Found,Phase 3 - Recovery 3-17,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,49,0,0
+1768144019413,63,Login-2,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768144019444,67,Add Candidate,200,OK,Phase 3 - Recovery 3-3,text,true,,339,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,0
+1768144019465,60,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-10,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,59,0,0
+1768144019628,77,Add Candidate,200,OK,Phase 3 - Recovery 3-20,text,true,,335,530,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,77,0,1
+1768144019762,112,Get Login Page,200,OK,Phase 3 - Recovery 3-13,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768144019762,49,Get Login Page-0,302,Found,Phase 3 - Recovery 3-13,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144019811,63,Get Login Page-1,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144019740,152,Login,200,OK,Phase 3 - Recovery 3-6,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768144019740,45,Login-0,302,Found,Phase 3 - Recovery 3-6,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768144019786,45,Login-1,302,Found,Phase 3 - Recovery 3-6,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768144019831,61,Login-2,200,OK,Phase 3 - Recovery 3-6,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144020071,78,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-16,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,78,0,0
+1768144020095,76,Add Candidate,200,OK,Phase 3 - Recovery 3-9,text,true,,339,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,1
+1768144020091,124,Get Login Page,200,OK,Phase 3 - Recovery 3-2,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768144020091,62,Get Login Page-0,302,Found,Phase 3 - Recovery 3-2,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,61,0,1
+1768144020153,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768144020276,152,Get Login Page,200,OK,Phase 3 - Recovery 3-19,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,77,0,1
+1768144020276,77,Get Login Page-0,302,Found,Phase 3 - Recovery 3-19,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,77,0,1
+1768144020353,75,Get Login Page-1,200,OK,Phase 3 - Recovery 3-19,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,75,0,1
+1768144020377,76,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-5,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,75,0,1
+1768144020340,168,Login,200,OK,Phase 3 - Recovery 3-12,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,0
+1768144020340,55,Login-0,302,Found,Phase 3 - Recovery 3-12,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,54,0,0
+1768144020395,55,Login-1,302,Found,Phase 3 - Recovery 3-12,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768144020450,58,Login-2,200,OK,Phase 3 - Recovery 3-12,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,57,0,1
+1768144020577,96,Add Candidate,200,OK,Phase 3 - Recovery 3-15,text,true,,333,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,96,0,1
+1768144020601,145,Get Login Page,200,OK,Phase 3 - Recovery 3-8,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,76,0,1
+1768144020601,77,Get Login Page-0,302,Found,Phase 3 - Recovery 3-8,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,76,0,1
+1768144020678,68,Get Login Page-1,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,68,0,1
+1768144020571,201,Login,200,OK,Phase 3 - Recovery 3-1,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,63,0,1
+1768144020571,63,Login-0,302,Found,Phase 3 - Recovery 3-1,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,63,0,1
+1768144020634,68,Login-1,302,Found,Phase 3 - Recovery 3-1,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,68,0,1
+1768144020702,70,Login-2,200,OK,Phase 3 - Recovery 3-1,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,69,0,1
+1768144020750,151,Login,200,OK,Phase 3 - Recovery 3-18,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,46,0,0
+1768144020750,46,Login-0,302,Found,Phase 3 - Recovery 3-18,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,46,0,0
+1768144020796,45,Login-1,302,Found,Phase 3 - Recovery 3-18,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,44,0,1
+1768144020841,60,Login-2,200,OK,Phase 3 - Recovery 3-18,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144020937,69,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-11,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,68,0,0
+1768144020948,75,Add Candidate,200,OK,Phase 3 - Recovery 3-4,text,true,,345,536,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,75,0,0
+1768144021168,132,Get Login Page,200,OK,Phase 3 - Recovery 3-14,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,55,0,1
+1768144021168,56,Get Login Page-0,302,Found,Phase 3 - Recovery 3-14,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,55,0,1
+1768144021224,76,Get Login Page-1,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,76,0,1
+1768144021229,170,Login,200,OK,Phase 3 - Recovery 3-7,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,1
+1768144021229,51,Login-0,302,Found,Phase 3 - Recovery 3-7,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,51,0,1
+1768144021280,61,Login-1,302,Found,Phase 3 - Recovery 3-7,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,61,0,0
+1768144021341,58,Login-2,200,OK,Phase 3 - Recovery 3-7,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768144021476,72,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-17,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,71,0,1
+1768144021526,72,Add Candidate,200,OK,Phase 3 - Recovery 3-10,text,true,,341,533,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,72,0,0
+1768144021512,134,Get Login Page,200,OK,Phase 3 - Recovery 3-3,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,0
+1768144021512,62,Get Login Page-0,302,Found,Phase 3 - Recovery 3-3,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,61,0,0
+1768144021574,72,Get Login Page-1,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,71,0,0
+1768144021706,111,Get Login Page,200,OK,Phase 3 - Recovery 3-20,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,50,0,1
+1768144021706,50,Get Login Page-0,302,Found,Phase 3 - Recovery 3-20,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144021756,61,Get Login Page-1,200,OK,Phase 3 - Recovery 3-20,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,61,0,1
+1768144021892,63,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-6,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,0
+1768144021874,162,Login,200,OK,Phase 3 - Recovery 3-13,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,45,0,1
+1768144021874,45,Login-0,302,Found,Phase 3 - Recovery 3-13,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,45,0,1
+1768144021919,50,Login-1,302,Found,Phase 3 - Recovery 3-13,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,1
+1768144021969,67,Login-2,200,OK,Phase 3 - Recovery 3-13,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768144022150,66,Add Candidate,200,OK,Phase 3 - Recovery 3-16,text,true,,333,525,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,65,0,0
+1768144022172,118,Get Login Page,200,OK,Phase 3 - Recovery 3-9,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,51,0,0
+1768144022172,51,Get Login Page-0,302,Found,Phase 3 - Recovery 3-9,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,51,0,0
+1768144022223,67,Get Login Page-1,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,66,0,1
+1768144022217,168,Login,200,OK,Phase 3 - Recovery 3-2,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768144022217,47,Login-0,302,Found,Phase 3 - Recovery 3-2,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,47,0,0
+1768144022264,52,Login-1,302,Found,Phase 3 - Recovery 3-2,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,52,0,1
+1768144022317,68,Login-2,200,OK,Phase 3 - Recovery 3-2,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,67,0,0
+1768144022454,66,Add Candidate,200,OK,Phase 3 - Recovery 3-5,text,true,,338,527,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,65,0,1
+1768144022509,67,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-12,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,67,0,0
+1768144022430,150,Login,200,OK,Phase 3 - Recovery 3-19,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768144022430,42,Login-0,302,Found,Phase 3 - Recovery 3-19,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768144022472,51,Login-1,302,Found,Phase 3 - Recovery 3-19,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768144022523,57,Login-2,200,OK,Phase 3 - Recovery 3-19,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,0
+1768144022674,128,Get Login Page,200,OK,Phase 3 - Recovery 3-15,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,54,0,0
+1768144022674,54,Get Login Page-0,302,Found,Phase 3 - Recovery 3-15,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,54,0,0
+1768144022728,74,Get Login Page-1,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,73,0,1
+1768144022773,81,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-1,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,81,0,1
+1768144022746,173,Login,200,OK,Phase 3 - Recovery 3-8,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,56,0,1
+1768144022746,57,Login-0,302,Found,Phase 3 - Recovery 3-8,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,56,0,1
+1768144022803,56,Login-1,302,Found,Phase 3 - Recovery 3-8,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,55,0,0
+1768144022859,60,Login-2,200,OK,Phase 3 - Recovery 3-8,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,59,0,0
+1768144022902,58,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-18,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,58,0,1
+1768144023006,77,Add Candidate,200,OK,Phase 3 - Recovery 3-11,text,true,,341,534,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,76,0,0
+1768144023030,110,Get Login Page,200,OK,Phase 3 - Recovery 3-4,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,52,0,0
+1768144023030,52,Get Login Page-0,302,Found,Phase 3 - Recovery 3-4,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,52,0,0
+1768144023082,58,Get Login Page-1,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,1
+1768144023400,103,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-7,text,true,,6631,261,20,20,http://localhost:8080/web/index.php/recruitment/viewCandidates,103,0,1
+1768144023301,247,Login,200,OK,Phase 3 - Recovery 3-14,text,true,,8443,882,20,20,http://localhost:8080/web/index.php/dashboard/index,74,0,1
+1768144023301,74,Login-0,302,Found,Phase 3 - Recovery 3-14,text,true,,698,353,20,20,http://localhost:8080/web/index.php/auth/validate,74,0,1
+1768144023375,80,Login-1,302,Found,Phase 3 - Recovery 3-14,text,true,,723,262,20,20,http://localhost:8080/web/index.php/auth/login,80,0,1
+1768144023456,92,Login-2,200,OK,Phase 3 - Recovery 3-14,text,true,,7022,267,20,20,http://localhost:8080/web/index.php/dashboard/index,90,0,0
+1768144023549,110,Add Candidate,200,OK,Phase 3 - Recovery 3-17,text,true,,339,529,20,20,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,108,0,1
+1768144023599,142,Get Login Page,200,OK,Phase 3 - Recovery 3-10,text,true,,7745,495,20,20,http://localhost:8080/web/index.php/dashboard/index,83,0,1
+1768144023599,84,Get Login Page-0,302,Found,Phase 3 - Recovery 3-10,text,true,,723,245,20,20,http://localhost:8080/web/index.php/auth/login,83,0,1
+1768144023683,58,Get Login Page-1,200,OK,Phase 3 - Recovery 3-10,text,true,,7022,250,20,20,http://localhost:8080/web/index.php/dashboard/index,58,0,0
+1768144023646,169,Login,200,OK,Phase 3 - Recovery 3-3,text,true,,8443,882,19,19,http://localhost:8080/web/index.php/dashboard/index,60,0,1
+1768144023646,60,Login-0,302,Found,Phase 3 - Recovery 3-3,text,true,,698,353,19,19,http://localhost:8080/web/index.php/auth/validate,60,0,1
+1768144023706,47,Login-1,302,Found,Phase 3 - Recovery 3-3,text,true,,723,262,19,19,http://localhost:8080/web/index.php/auth/login,47,0,1
+1768144023753,62,Login-2,200,OK,Phase 3 - Recovery 3-3,text,true,,7022,267,19,19,http://localhost:8080/web/index.php/dashboard/index,62,0,1
+1768144023818,163,Login,200,OK,Phase 3 - Recovery 3-20,text,true,,8443,882,18,18,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768144023818,48,Login-0,302,Found,Phase 3 - Recovery 3-20,text,true,,698,353,18,18,http://localhost:8080/web/index.php/auth/validate,48,0,0
+1768144023866,47,Login-1,302,Found,Phase 3 - Recovery 3-20,text,true,,723,262,18,18,http://localhost:8080/web/index.php/auth/login,46,0,1
+1768144023913,68,Login-2,200,OK,Phase 3 - Recovery 3-20,text,true,,7022,267,18,18,http://localhost:8080/web/index.php/dashboard/index,68,0,0
+1768144023956,74,Add Candidate,200,OK,Phase 3 - Recovery 3-6,text,true,,338,532,17,17,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,74,0,1
+1768144024037,60,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-13,text,true,,6631,261,16,16,http://localhost:8080/web/index.php/recruitment/viewCandidates,60,0,0
+1768144024217,120,Get Login Page,200,OK,Phase 3 - Recovery 3-16,text,true,,7745,495,15,15,http://localhost:8080/web/index.php/dashboard/index,48,0,0
+1768144024217,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-16,text,true,,723,245,15,15,http://localhost:8080/web/index.php/auth/login,48,0,0
+1768144024265,72,Get Login Page-1,200,OK,Phase 3 - Recovery 3-16,text,true,,7022,250,15,15,http://localhost:8080/web/index.php/dashboard/index,72,0,1
+1768144024386,63,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-2,text,true,,6631,261,14,14,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,0
+1768144024291,168,Login,200,OK,Phase 3 - Recovery 3-9,text,true,,8443,882,13,13,http://localhost:8080/web/index.php/dashboard/index,53,0,0
+1768144024291,54,Login-0,302,Found,Phase 3 - Recovery 3-9,text,true,,698,353,13,13,http://localhost:8080/web/index.php/auth/validate,53,0,0
+1768144024345,51,Login-1,302,Found,Phase 3 - Recovery 3-9,text,true,,723,262,13,13,http://localhost:8080/web/index.php/auth/login,50,0,0
+1768144024396,63,Login-2,200,OK,Phase 3 - Recovery 3-9,text,true,,7022,267,13,13,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768144024577,61,Add Candidate,200,OK,Phase 3 - Recovery 3-12,text,true,,337,531,12,12,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,61,0,0
+1768144024580,63,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-19,text,true,,6631,261,11,11,http://localhost:8080/web/index.php/recruitment/viewCandidates,63,0,1
+1768144024537,110,Get Login Page,200,OK,Phase 3 - Recovery 3-5,text,true,,7745,495,10,10,http://localhost:8080/web/index.php/dashboard/index,48,0,1
+1768144024537,48,Get Login Page-0,302,Found,Phase 3 - Recovery 3-5,text,true,,723,245,10,10,http://localhost:8080/web/index.php/auth/login,48,0,1
+1768144024585,62,Get Login Page-1,200,OK,Phase 3 - Recovery 3-5,text,true,,7022,250,10,10,http://localhost:8080/web/index.php/dashboard/index,62,0,0
+1768144024854,67,Add Candidate,200,OK,Phase 3 - Recovery 3-1,text,true,,335,530,9,9,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,66,0,1
+1768144024803,154,Login,200,OK,Phase 3 - Recovery 3-15,text,true,,8443,882,8,8,http://localhost:8080/web/index.php/dashboard/index,42,0,0
+1768144024803,42,Login-0,302,Found,Phase 3 - Recovery 3-15,text,true,,698,353,8,8,http://localhost:8080/web/index.php/auth/validate,42,0,0
+1768144024846,45,Login-1,302,Found,Phase 3 - Recovery 3-15,text,true,,723,262,8,8,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768144024891,66,Login-2,200,OK,Phase 3 - Recovery 3-15,text,true,,7022,267,8,8,http://localhost:8080/web/index.php/dashboard/index,65,0,1
+1768144024920,71,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-8,text,true,,6631,261,7,7,http://localhost:8080/web/index.php/recruitment/viewCandidates,71,0,0
+1768144024962,65,Add Candidate,200,OK,Phase 3 - Recovery 3-18,text,true,,338,532,6,6,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,64,0,1
+1768144025084,116,Get Login Page,200,OK,Phase 3 - Recovery 3-11,text,true,,7745,495,5,5,http://localhost:8080/web/index.php/dashboard/index,45,0,0
+1768144025084,45,Get Login Page-0,302,Found,Phase 3 - Recovery 3-11,text,true,,723,245,5,5,http://localhost:8080/web/index.php/auth/login,45,0,0
+1768144025129,71,Get Login Page-1,200,OK,Phase 3 - Recovery 3-11,text,true,,7022,250,5,5,http://localhost:8080/web/index.php/dashboard/index,71,0,1
+1768144025142,159,Login,200,OK,Phase 3 - Recovery 3-4,text,true,,8443,882,4,4,http://localhost:8080/web/index.php/dashboard/index,51,0,0
+1768144025142,51,Login-0,302,Found,Phase 3 - Recovery 3-4,text,true,,698,353,4,4,http://localhost:8080/web/index.php/auth/validate,51,0,0
+1768144025193,49,Login-1,302,Found,Phase 3 - Recovery 3-4,text,true,,723,262,4,4,http://localhost:8080/web/index.php/auth/login,49,0,1
+1768144025242,59,Login-2,200,OK,Phase 3 - Recovery 3-4,text,true,,7022,267,4,4,http://localhost:8080/web/index.php/dashboard/index,59,0,1
+1768144025503,61,Add Candidate,200,OK,Phase 3 - Recovery 3-7,text,true,,337,533,3,3,http://localhost:8080/web/index.php/api/v2/recruitment/candidates,60,0,1
+1768144025549,61,Navigate to Recruitment,200,OK,Phase 3 - Recovery 3-14,text,true,,6631,261,2,2,http://localhost:8080/web/index.php/recruitment/viewCandidates,61,0,0
+1768144025660,107,Get Login Page,200,OK,Phase 3 - Recovery 3-17,text,true,,7745,495,1,1,http://localhost:8080/web/index.php/dashboard/index,47,0,0
+1768144025660,47,Get Login Page-0,302,Found,Phase 3 - Recovery 3-17,text,true,,723,245,1,1,http://localhost:8080/web/index.php/auth/login,47,0,0
+1768144025707,60,Get Login Page-1,200,OK,Phase 3 - Recovery 3-17,text,true,,7022,250,1,1,http://localhost:8080/web/index.php/dashboard/index,59,0,1
